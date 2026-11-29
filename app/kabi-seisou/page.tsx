@@ -8,6 +8,7 @@ const TITLE = "部屋のカビ掃除のやり方｜安全な除去手順と再�
 const DESC =
   "壁・押し入れ・水回りなどに広がったカビを安全に掃除する手順を解説します。カビが発生する条件と部屋の中の発生場所、場所別の除去5ステップ、健康リスクを避けるための保護具と洗剤の注意点、避けるべき行動、清掃業者に相談すべきサイン、再発防止の環境づくりまでをまとめています。";
 const PUBLISHED = "2026-08-12";
+const MODIFIED = "2026-11-29";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -147,7 +148,7 @@ const articleLd = {
   author: { "@type": "Organization", name: "片付けレスキュー編集部" },
   publisher: { "@type": "Organization", name: "片付けレスキュー" },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE}${PATH}`,
 };
 
@@ -188,9 +189,23 @@ export default function Page() {
         <div className="flex items-center gap-3 text-sm text-text-muted mb-6">
           <time dateTime={PUBLISHED}>公開：2026年8月12日</time>
           <span className="w-px h-3 bg-border" />
+          <time dateTime={MODIFIED}>更新：2026年11月29日</time>
+          <span className="w-px h-3 bg-border" />
           <span>片付けレスキュー編集部</span>
         </div>
         <p className="text-[15px] leading-8 text-text-secondary">
+          部屋のカビは、換気をしたうえで、よくしぼった雑巾で静かに拭き取り、市販のカビ取り剤や消毒用アルコールで除去するのが基本です。
+          乾いた雑巾で拭く、掃除機をかける、いきなりスプレーを吹きかけるといった方法は胞子を飛び散らせるため避けます。
+          塩素系のカビ取り剤は酸性タイプの洗浄剤と一緒に使わず、除去した後は風通しをよくして乾かし、湿気がこもる環境を変えることで再発を防ぎます。
+        </p>
+        <p className="mt-4 text-[15px] leading-8 text-text-secondary">
+          札幌市保健所も同じ手順を案内しています。カビはじめじめした暗い場所を好んで押入れや浴室、トイレなどに繁殖し、カビを餌にするダニの増殖やアレルギーの原因になるとされています。
+          いきなり乾いた雑巾でふく、掃除機をかける、スプレータイプの薬剤をふきかけるといった方法は、胞子が飛び散ってかえって広がり健康上もよくないため、よくしぼった雑巾で静かにふき取るよう案内しています。
+          あわせて、薬剤によって壁紙などが変色したり完全に除去できなかったりすることがあること、元の環境のままでは短期間で再び繁殖すること、塩素系カビ取り剤と酸性タイプの洗浄剤を混ぜると塩素ガスが発生して大変危険であることも示しています（出典：
+          <a href="https://www.city.sapporo.jp/hokenjo/f3seikatu/f42shitunai/f42ketsurokabi.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">札幌市「結露・カビ対策」</a>
+          ・2026年11月29日確認）。
+        </p>
+        <p className="mt-4 text-[15px] leading-8 text-text-secondary">
           壁や押し入れにカビが広がっている、掃除しても同じ場所に再発するといった問題が繰り返される原因は、除去の方法、部屋の環境、またはその両方にあります。カビ掃除には、安全に関わる注意点も多くあります。
         </p>
         <p className="mt-4 text-[15px] leading-8 text-text-secondary">
