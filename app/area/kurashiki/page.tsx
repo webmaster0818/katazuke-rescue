@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/kurashiki/";
-const UPDATED = "2026年9月8日";
-const UPDATED_ISO = "2026-09-08";
+const UPDATED = "2026年12月7日";
+const UPDATED_ISO = "2026-12-07";
 
 export const metadata: Metadata = {
   title: "倉敷のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（倉敷対応）" },
+      { k: "対応エリア", v: "全国47都道府県（倉敷市の掲載業者35件）", note: "出典: https://m-ihinseiri.jp/partners/pref-33/city-33202/（2026年12月7日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（倉敷市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/okayama/2/（2026年12月7日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（倉敷対応）" },
+      { k: "対応エリア", v: "全国47都道府県（倉敷市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/okayama/kurashiki（2026年12月7日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（倉敷から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "倉敷市の掲載業者35件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "倉敷市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "倉敷市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -540,6 +540,19 @@ export default function AreaKurashikiPage() {
         自力で運べる少量なら自治体の収集、蔵や納屋ひとつ分のようにまとまった量なら業者、という使い分けが基本形です。申し込みから収集までの流れは<Link href="/sodaigomi-moushikomi-nagare/" className="text-primary underline underline-offset-2">粗大ごみ申し込みの流れ</Link>、希望日が取れないときの対処は<Link href="/sodaigomi-konzatsu-taisaku/" className="text-primary underline underline-offset-2">粗大ごみの予約が取れないときの対処</Link>、自治体の収集と業者の使い分けは<Link href="/jichitai-gyousha-tsukaiwake/" className="text-primary underline underline-offset-2">自治体と業者の使い分け</Link>で解説しています。費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で確認できます。
       </p>
 
+      {/* 地域固有の公式情報（2026-12-07 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">倉敷市の粗大ごみの出し方（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>家具・自転車などの大型ごみ（大きさが18リットル缶以上のもの）と複合製品は粗大ごみで、ごみステーションでは収集していません。戸別収集を利用するか、市の処理施設へ自分で持ち込みます（どちらも有料）。</li>
+          <li>戸別収集は粗大ごみ受付けセンター（086-435-5300、月曜日〜金曜日9時〜17時）へ電話で申し込みます。地区ごとに収集日が決まっているため、遅くとも7日前までに申し込むよう案内されています。過去に戸別収集を利用した方はインターネットでも申し込めます。</li>
+          <li>収集日までに手数料額分の「粗大ごみ処理券」をスーパー・コンビニなどの販売所で買い、1品ごとに貼って、収集日の朝8時30分までに自宅の敷地出入り口や玄関前などに出します。立ち会いは不要です。</li>
+          <li>玄関先などへの持ち出しが難しい場合は、倉敷市シルバー人材センターの家具持出しサービス（有料）が案内されています。真備地区は戸別収集を利用できません。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.kurashiki.okayama.jp/kurashi/kankyo/1003645/1013690/1003647/1003650/1011342.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">倉敷市「粗大ごみについて」</a>、<a href="https://www.city.kurashiki.okayama.jp/kurashi/kankyo/1003645/1013690/1003647/1003650/1003651.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">倉敷市「戸別収集を希望」</a>（2026年12月7日確認）
+        </p>
+      </div>
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
       <p className="text-[15px] leading-8 text-text-secondary mb-6">

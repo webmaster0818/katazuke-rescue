@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/shizuoka/";
-const UPDATED = "2026年8月13日";
-const UPDATED_ISO = "2026-08-13";
+const UPDATED = "2026年12月7日";
+const UPDATED_ISO = "2026-12-07";
 
 export const metadata: Metadata = {
   title: "静岡のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（静岡対応）" },
+      { k: "対応エリア", v: "全国47都道府県（静岡市の掲載業者47件）", note: "出典: https://m-ihinseiri.jp/partners/pref-22/city-group-2210/（2026年12月7日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（静岡市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/shizuoka/1/（2026年12月7日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（静岡対応）" },
+      { k: "対応エリア", v: "全国47都道府県（静岡市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/shizuoka/shizuoka（2026年12月7日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（静岡から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "静岡市の掲載業者47件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "静岡市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "静岡市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -536,6 +536,19 @@ export default function AreaShizuokaPage() {
         帰省に合わせて片付ける場合、申し込みから収集日までの期間を数日の滞在に収めるのは難しいことが多く、収集日に立ち会える人が現地にいないという事情も生まれます。実家に親が住んでいて収集日に対応できるなら少量は自治体へ、家族だけで運べない大型家財や一度に量を出したい場面は業者へ、と使い分けることをおすすめします。費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で解説しています。
       </p>
 
+      {/* 地域固有の公式情報（2026-12-07 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">静岡市の粗大ごみの出し方（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>葵区（安倍6地区を除く）・駿河区・清水区の不燃・粗大ごみは、申し込みが必要な戸別収集で、自宅の敷地まで収集に来ます。収集日は地域ごとに月1回決まっています。</li>
+          <li>申し込み期限は収集日の1週間前までで、1回に出せる量は7点までです。7点を超える分は翌月以降に改めて申し込むか、清掃工場へ直接持ち込みます。</li>
+          <li>申し込み先は不燃・粗大ごみ受付センター（フリーダイヤル0120-532-471、月曜日〜金曜日9時〜19時、年末年始を除く）です。インターネットの受付窓口は2回目以降の方が使えます。</li>
+          <li>年末年始は、電話の申し込みが12月28日（月曜日）19時まで、年始は1月4日（月曜日）9時からと案内されています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.shizuoka.lg.jp/gomi/s000679.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">静岡市「不燃・粗大ごみの出し方」</a>（2026年12月7日確認）
+        </p>
+      </div>
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
       <p className="text-[15px] leading-8 text-text-secondary mb-6">
