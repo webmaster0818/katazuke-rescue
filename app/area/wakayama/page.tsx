@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/wakayama/";
-const UPDATED = "2026年8月19日";
-const UPDATED_ISO = "2026-08-19";
+const UPDATED = "2026年12月8日";
+const UPDATED_ISO = "2026-12-08";
 
 export const metadata: Metadata = {
   title: "和歌山のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（和歌山対応）" },
+      { k: "対応エリア", v: "全国47都道府県（和歌山市の掲載業者94件）", note: "出典: https://m-ihinseiri.jp/partners/pref-30/city-30201/（2026年12月8日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（和歌山市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/wakayama/1/（2026年12月8日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（和歌山対応）" },
+      { k: "対応エリア", v: "全国47都道府県（和歌山市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/wakayama/wakayama（2026年12月8日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（和歌山から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "和歌山市の掲載業者94件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "和歌山市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "和歌山市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -536,6 +536,19 @@ export default function AreaWakayamaPage() {
         近くに住む親族が指定場所まで出せる状況なら、少量の処分は自治体の収集で費用を抑えられます。一方、滞在中にまとめて手放したい場合や、大型品が多い場合は、当日に運び出しまで済ませられる業者の方が確実です。家電リサイクル法の対象品目のように粗大ごみとして出せない物もあるため、対象外品目の処分先は先に調べておいてください。申し込み方法・料金・対象品目は自治体ごとに異なるため、必ず家のある市区町村の案内を確認してください。役割分担の考え方は<Link href="/jichitai-gyousha-tsukaiwake/" className="text-primary underline underline-offset-2">自治体と業者の使い分けガイド</Link>、費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で解説しています。
       </p>
 
+      {/* 地域固有の公式情報（2026-12-08 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">和歌山市の粗大ごみの出し方（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>家具類・寝具類・楽器類・家電製品等で1辺の長さが30cmを越えるものが粗大ごみの対象で、処分方法は「個別収集」と「自己搬入」の2通りです。テレビ・エアコン・冷蔵庫・冷凍庫・洗濯機・衣類乾燥機は、事前にリサイクル券を郵便局で購入するよう案内されています。</li>
+          <li>個別収集は粗大ごみ受付センター（0570-666-202、月曜日〜金曜日〔祝日を除く〕8時30分〜16時）へ申し込みます。1回につき2〜15点で、市内在住の方が自身の粗大ごみを出す場合に限られます。令和3年4月1日以降に電話で申し込んだことがある方は、インターネットでも24時間申し込めます。</li>
+          <li>収集は原則として受付日の翌週以降で、地区によって収集日が異なります。収集日当日の8時までに、受付時に打ち合わせた場所へ「お名前・粗大ごみ」と書いた紙を貼って出します。段ボールや発泡スチロールなどの梱包材は分別して出します。</li>
+          <li>自分で持ち込む場合は、青岸ストックヤード（和歌山市湊1342-8、073-435-5560、月曜日〜土曜日〔祝日含む〕9時〜15時30分）へ品目ごとに分別して搬入します。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://rerecle.net/wakekata/sodaigomi.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">和歌山市（リリクルネット）「粗大ごみの個別収集の申し込み方法」</a>、<a href="https://rerecle.net/wakekata/self-loading.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">和歌山市（リリクルネット）「ごみの自己搬入について」</a>（2026年12月8日確認）
+        </p>
+      </div>
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
       <p className="text-[15px] leading-8 text-text-secondary mb-6">

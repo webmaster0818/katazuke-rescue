@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/himeji/";
-const UPDATED = "2026年9月8日";
-const UPDATED_ISO = "2026-09-08";
+const UPDATED = "2026年12月8日";
+const UPDATED_ISO = "2026-12-08";
 
 export const metadata: Metadata = {
   title: "姫路のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（姫路対応）" },
+      { k: "対応エリア", v: "全国47都道府県（姫路市の掲載業者128件）", note: "出典: https://m-ihinseiri.jp/partners/pref-28/city-28201/（2026年12月8日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（姫路市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/hyogo/2/（2026年12月8日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（姫路対応）" },
+      { k: "対応エリア", v: "全国47都道府県（姫路市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/hyogo/himeji（2026年12月8日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（姫路から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "姫路市の掲載業者128件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "姫路市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "姫路市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -540,6 +540,20 @@ export default function AreaHimejiPage() {
         帰省中に自力で運べる少量なら自治体の収集、家一軒分のようにまとまった量や限られた日程で終わらせたい片付けなら業者、という使い分けが基本形です。遠方から通う場合は、自治体の収集日と帰省の日程が合うかどうかも判断材料になります。申し込みから収集までの流れは<Link href="/sodaigomi-moushikomi-nagare/" className="text-primary underline underline-offset-2">粗大ごみ申し込みの流れ</Link>、自治体の収集と業者の使い分けは<Link href="/jichitai-gyousha-tsukaiwake/" className="text-primary underline underline-offset-2">自治体と業者の使い分け</Link>、ごみ出しのルールに迷ったときの相談先は<Link href="/gomidashi-rule-soudan/" className="text-primary underline underline-offset-2">ごみ出しルールの相談先</Link>で解説しています。費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で確認できます。
       </p>
 
+      {/* 地域固有の公式情報（2026-12-08 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">姫路市の大型の不用品の出し方（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>旧姫路市域では、机・イス・ベッド・タンスなどの木製製品は「木製品類」、自転車・スチール製品・ストーブなどは「金属複合製品類」として出します。木製品類はできるだけこわして束ね、金属複合製品類はできるだけばらして選別して出すよう案内されています。</li>
+          <li>50キログラム以上の重量物は、エコパークあぼしへ持ち込むか、一般廃棄物処理（収集運搬）業者に依頼します。</li>
+          <li>自分で持ち込む場合、旧姫路市域の処理料金は積載量10キログラムあたり130円です。家具・ベッド・ふとん・電化製品などはエコパークあぼし（月曜日〜土曜日の8時〜17時。12月31日〜1月3日は除く）へ分別して搬入します。テレビ・エアコン・洗濯機・衣類乾燥機・冷蔵庫・冷凍庫・パソコンは搬入できません。夢前町・香寺町・安富町・家島町の各域は持ち込み先が異なります。</li>
+          <li>年末の持ち込みについて市は、昨年末は最大3時間を超える待ち時間で場内や周辺道路に大渋滞が発生したとして、12月中旬から、あるいは年が明けてからの搬入を検討するよう呼びかけています（受付は16時30分までの協力依頼）。</li>
+          <li>姫路市は不用品回収を業者に委託しておらず、鉄くず等の不用品回収業者に許可等を出すこともないとしています。被害にあった場合の相談先は姫路市消費生活センター（079-221-2110）です。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.himeji.lg.jp/kurashi/0000000047.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">姫路市「木製品類（旧姫路市域）」</a>、<a href="https://www.city.himeji.lg.jp/kurashi/0000000048.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">姫路市「金属複合製品類（旧姫路市域）」</a>、<a href="https://www.city.himeji.lg.jp/kurashi/0000000155.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">姫路市「自分で持ち込む場合（有料）」</a>、<a href="https://www.city.himeji.lg.jp/kurashi/0000034657.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">姫路市「エコパークあぼしへの年末のゴミ持ち込み」</a>、<a href="https://www.city.himeji.lg.jp/kurashi/0000020249.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">姫路市「違法な不用品回収業者にご注意を」</a>（2026年12月8日確認）
+        </p>
+      </div>
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
       <p className="text-[15px] leading-8 text-text-secondary mb-6">
