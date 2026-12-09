@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/fukuyama/";
-const UPDATED = "2026年9月17日";
-const UPDATED_ISO = "2026-09-17";
+const UPDATED = "2026年12月9日";
+const UPDATED_ISO = "2026-12-09";
 
 export const metadata: Metadata = {
   title: "福山のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（福山対応）" },
+      { k: "対応エリア", v: "全国47都道府県（福山市の掲載業者35件）", note: "出典: https://m-ihinseiri.jp/partners/pref-34/city-34207/（2026年12月9日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（福山市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/hiroshima/7/（2026年12月9日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（福山対応）" },
+      { k: "対応エリア", v: "全国47都道府県（福山市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/hiroshima/fukuyama（2026年12月9日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（福山から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "福山市の掲載業者35件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "福山市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "福山市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -540,6 +540,19 @@ export default function AreaFukuyamaPage() {
         日程に余裕があり自力で運べる少量なら自治体の収集、期限が迫っている場合や自分で運び出せない大型品、家一軒分のようにまとまった量なら業者、という使い分けが基本形です。おもちゃや小物、消耗品を自治体の収集で先に減らし、大型のケージや傷んだカーペット、家具を業者にまとめて頼む組み合わせも有効です。申し込みから収集までの流れは<Link href="/sodaigomi-moushikomi-nagare/" className="text-primary underline underline-offset-2">粗大ごみ申し込みの流れ</Link>、自治体の収集と業者の使い分けは<Link href="/jichitai-gyousha-tsukaiwake/" className="text-primary underline underline-offset-2">自治体と業者の使い分け</Link>、自分で運べる分を持ち込む場合は<Link href="/jiko-hannyu-shobun/" className="text-primary underline underline-offset-2">自己搬入での処分</Link>、ごみ出しのルールに迷ったときの相談先は<Link href="/gomidashi-rule-soudan/" className="text-primary underline underline-offset-2">ごみ出しルールの相談先</Link>で解説しています。費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で確認できます。
       </p>
 
+      {/* 地域固有の公式情報（2026-12-09 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">福山市の大型ごみ・片付けごみの出し方（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>福山市では、木製の家具類・寝具類は年4回の「燃やせる粗大ごみ」の日に収集しています。大きさは「不燃（破砕）ごみ」「燃やせる粗大ごみ」ともに一辺2m以下（2人で積込みができるもの）です。</li>
+          <li>年末の大掃除や片付けで出た一時多量ごみはごみステーションに出しても収集されません。自分でごみ処理施設へ持ち込むか、「一般廃棄物収集運搬業許可業者」に依頼します。少量ならごみステーションに出せます。</li>
+          <li>燃やせる粗大ごみの持ち込み先は福山ローズエネルギーセンター（箕沖町107番地14・084-981-2020）で、ごみ処理施設の受け入れは月曜日〜金曜日（祝日を除く）午前8時45分〜午後4時45分です。処分手数料がかかる場合があるため、事前に施設へ連絡するよう案内されています。</li>
+          <li>家庭の廃棄物を回収するには福山市の一般廃棄物収集運搬業許可や委託が必要で、市は無許可で回収する業者に廃家電や粗大ごみを出さないよう呼びかけています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.fukuyama.hiroshima.jp/koho-detail02/koho-202612/415368.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">福山市ホームページ（年末の大掃除・片付けで出たごみの出し方の案内）</a>（2026年12月9日確認）
+        </p>
+      </div>
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
       <p className="text-[15px] leading-8 text-text-secondary mb-6">

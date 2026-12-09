@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/tsu/";
-const UPDATED = "2026年9月8日";
-const UPDATED_ISO = "2026-09-08";
+const UPDATED = "2026年12月9日";
+const UPDATED_ISO = "2026-12-09";
 
 export const metadata: Metadata = {
   title: "津のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（津対応）" },
+      { k: "対応エリア", v: "全国47都道府県（津市の掲載業者77件）", note: "出典: https://m-ihinseiri.jp/partners/pref-24/city-24201/（2026年12月9日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（津市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/mie/1/（2026年12月9日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（津対応）" },
+      { k: "対応エリア", v: "全国47都道府県（津市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/mie/tsu（2026年12月9日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（津から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "津市の掲載業者77件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "津市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "津市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -534,12 +534,25 @@ export default function AreaTsuPage() {
       {/* 5｜自治体との使い分け */}
       <H2 id="jichitai" num="5">自治体の粗大ごみ収集との使い分け</H2>
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
-        津市をはじめとする自治体には粗大ごみの収集制度があり、費用を抑えて処分したい場合の基本の選択肢です。一般論として、自治体の収集は料金が比較的安い一方で、事前の申し込みが必要で収集日まで日数がかかることがあり、指定場所までの搬出は自分で行うのが基本です。また、家電リサイクル法の対象品目のように、粗大ごみとして出せないものもあります。申し込み方法・料金・対象品目・出し方は自治体ごとに異なるため、必ずお住まいの市区町村の公式案内をご確認ください。
+        自治体の収集は費用を抑えて処分したい場合の基本の選択肢ですが、津市の家庭ごみの分別区分には粗大ごみという区分がありません（出し方は下の市の公式情報を参照）。一般論として、自治体の収集は料金が比較的安い一方で、事前の申し込みが必要で収集日まで日数がかかることがあり、指定場所までの搬出は自分で行うのが基本です。また、家電リサイクル法の対象品目のように、粗大ごみとして出せないものもあります。申し込み方法・料金・対象品目・出し方は自治体ごとに異なるため、必ずお住まいの市区町村の公式案内をご確認ください。
       </p>
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         自力で運べる少量の物は自治体の収集、大型家具や物置ひとつ分のようにまとまった量は業者に依頼するのが基本的な使い分けです。申し込みから収集までの流れは<Link href="/sodaigomi-moushikomi-nagare/" className="text-primary underline underline-offset-2">粗大ごみ申し込みの流れ</Link>、希望日が取れないときの対処は<Link href="/sodaigomi-konzatsu-taisaku/" className="text-primary underline underline-offset-2">粗大ごみの予約が取れないときの対処</Link>で解説しています。自治体で受け付けている場合の持ち込みについては<Link href="/jiko-hannyu-shobun/" className="text-primary underline underline-offset-2">ごみ処理施設への自己搬入</Link>も参考にしてください。費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で確認できます。
       </p>
 
+      {/* 地域固有の公式情報（2026-12-09 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">津市の大型家具・片付けごみの出し方（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>津市の家庭ごみの分別区分には、粗大ごみという区分がありません。長辺1メートル以上の大型家具は、解体して該当する分別区分の日に出すか、津市リサイクルセンター（津市片田田中町1342番地1）へ自己搬入します。</li>
+          <li>家庭にあった大型家具でも、片づけを事業者が行った場合は家庭ごみ一時集積所に出せず、引き受けた事業者が処分します。</li>
+          <li>引っ越しや大掃除で一時的に出た大量のごみは、分別したうえで各処理施設へ自分で搬入するよう案内されています。家庭ごみの施設使用料は20キログラム以下が無料、20キログラムを超えると超える重量10キログラムごとに150円が加算されます。</li>
+          <li>要支援・要介護認定者、障がい者、75歳以上の方のみで構成される世帯で搬出が難しい場合は、市職員が無料で収集に伺うごみ出し支援があります（問い合わせ：環境政策課）。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.info.city.tsu.mie.jp/kurashi/gomi_kankyo/1001596/1001597/1013452.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">津市「大型家具」</a>、<a href="https://www.info.city.tsu.mie.jp/kurashi/gomi_kankyo/1001596/1001597/1011490.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">津市「引っ越しごみや大掃除のごみ」</a>、<a href="https://www.info.city.tsu.mie.jp/kurashi/gomi_kankyo/1001596/1001670/1001674.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">津市「ごみ処理施設への持ち込み」</a>、<a href="https://www.info.city.tsu.mie.jp/kurashi/gomi_kankyo/1001596/1012635/1001603.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">津市「大型家具などのごみ出し支援」</a>（2026年12月9日確認）
+        </p>
+      </div>
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
       <p className="text-[15px] leading-8 text-text-secondary mb-6">
