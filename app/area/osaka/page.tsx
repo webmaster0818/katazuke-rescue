@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/osaka/";
-const UPDATED = "2026年8月12日";
-const UPDATED_ISO = "2026-08-12";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 export const metadata: Metadata = {
   title: "大阪のゴミ屋敷片付け・不用品回収業者おすすめ4選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（大阪対応）" },
+      { k: "対応エリア", v: "全国47都道府県（大阪市の掲載業者154件）", note: "出典: https://m-ihinseiri.jp/partners/pref-27/city-group-2710/（2026年12月10日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（大阪市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/osaka/1/（2026年12月10日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（大阪対応）" },
+      { k: "対応エリア", v: "全国47都道府県（大阪市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/osaka/osaka（2026年12月10日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -162,9 +162,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（大阪から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "大阪市の掲載業者154件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "大阪市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "大阪市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -512,6 +512,20 @@ export default function AreaOsakaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         大阪市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/osaka/sodaigomi/" className="text-primary underline underline-offset-2">大阪市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-10 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">大阪市で粗大ごみに出せない家電・品目（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>家庭用のエアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機の4品目は家電リサイクル法の対象で、大阪市は引き取りや収集・運搬を行っていません。</li>
+          <li>買い換える場合や購入した店が分かる場合は販売店に引き取りを依頼します。購入した店が分からない場合は、郵便局でリサイクル料金を払って家電リサイクル券を用意し、指定引取場所に持ち込みます。自分で運べない場合は、大阪市一般廃棄物（ごみ）収集運搬業許可を持つ業者に運搬を依頼し、運搬料金を払ってリサイクル券とともに引き渡します。</li>
+          <li>このほか、ピアノ、金庫（手提げ金庫を除く）、消火器、自動車用タイヤ、バッテリー、ガスボンベ、灯油、塗料、オートバイなども大阪市では収集しません。品目ごとに販売店・メーカーなどへ相談するよう市は案内しています。</li>
+          <li>実家や空き家の片付けでこれらの品目が残っている場合は、業者に見積もりを頼む段階で、引き取りの可否と費用の内訳を確かめておくと迷いません。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.osaka.lg.jp/kankyo/page/0000369358.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">大阪市「家電リサイクル法対象品目の出し方」</a>、<a href="https://www.city.osaka.lg.jp/kankyo/page/0000369364.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">大阪市「大阪市で収集しないもの」</a>（いずれも2026年12月10日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

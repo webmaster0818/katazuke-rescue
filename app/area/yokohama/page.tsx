@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/yokohama/";
-const UPDATED = "2026年8月12日";
-const UPDATED_ISO = "2026-08-12";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 export const metadata: Metadata = {
   title: "横浜のゴミ屋敷片付け・不用品回収業者おすすめ2選【2026年版】",
@@ -70,7 +70,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（横浜対応）" },
+      { k: "対応エリア", v: "全国47都道府県（横浜市の掲載業者204件）", note: "出典: https://m-ihinseiri.jp/partners/pref-14/city-group-1410/（2026年12月10日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -108,10 +108,10 @@ const companies: AreaCompany[] = [
 
 // 比較表（7社・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "横浜市の掲載業者204件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
   { slug: "blue-clean", name: "ブルークリーン", area: "全国（FC店を含む施工パートナー27社）", price: "見積もりで確認（公式に料金表なし）", point: "特殊清掃〜原状回復まで一貫対応" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "横浜市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "横浜市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
   { slug: "otasuke-usagi", name: "お助けうさぎ", area: "関東・山梨・長野・静岡・愛知・岐阜・福島の13都県", price: "4,980円〜（税込・パック料金）", point: "回収・買取・清掃を一括対応（神奈川対応）" },
@@ -460,6 +460,20 @@ export default function AreaYokohamaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         横浜市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/yokohama/sodaigomi/" className="text-primary underline underline-offset-2">横浜市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-10 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">横浜市で引っ越し・遺品整理のごみが一度に多く出るとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>引っ越しや遺品整理など、家庭から一度に多量に出るごみ（一時多量ごみ）は、収集に支障をきたすため、まとめて集積場所に出すことができません。市の処理施設等に自分で持ち込むか、一般廃棄物収集運搬の許可を受けた業者に処理を依頼します。</li>
+          <li>燃やすごみは市内4か所の焼却工場に持ち込めます。お住まいの区の資源循環局事務所に事前に申し込み（最短の持ち込み可能日は申し込みから6日後）、1キロあたり13円の処理費用がかかります。</li>
+          <li>燃えないごみ・缶・びん・ペットボトル・古紙・古布などは各区の資源循環局事務所（センターリサイクル）に持ち込め、処理費用はかかりません（家庭から出たものに限る）。粗大ごみは市内4か所の自己搬入ヤードに持ち込めます（事前申し込み・品目ごとの手数料）。</li>
+          <li>一時多量ごみとして出す場合も、業者に依頼する場合も、家庭ごみとしての分別が必要です。チラシやインターネット広告を見て無許可の廃棄物回収業者に依頼し、高額な料金を請求された事例があるとして、市は注意を呼びかけています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/gomi/shushufuka/itijitaryou.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">横浜市「一時多量ごみ（引っ越しや遺品整理など）」</a>（いずれも2026年12月10日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/nagoya/";
-const UPDATED = "2026年8月12日";
-const UPDATED_ISO = "2026-08-12";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 export const metadata: Metadata = {
   title: "名古屋のゴミ屋敷片付け・不用品回収業者おすすめ4選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（名古屋対応）" },
+      { k: "対応エリア", v: "全国47都道府県（名古屋市の掲載業者67件）", note: "出典: https://m-ihinseiri.jp/partners/pref-23/city-group-2310/（2026年12月10日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（名古屋市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/aichi/1/（2026年12月10日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（名古屋対応）" },
+      { k: "対応エリア", v: "全国47都道府県（名古屋市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/aichi/nagoya（2026年12月10日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -162,9 +162,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（名古屋から利用できる・検討できるサービス。料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "名古屋市の掲載業者67件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "名古屋市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "名古屋市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配。運営会社は名古屋" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -512,6 +512,20 @@ export default function AreaNagoyaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         名古屋市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/nagoya/sodaigomi/" className="text-primary underline underline-offset-2">名古屋市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-10 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">名古屋市で片付けのごみが一度に多く出るとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>引越しや片付け、遺品整理などで一度に大量に出るごみ（一時多量ごみ）の処理方法として、名古屋市は「通常の市の収集で計画的に出す」「自分で処理施設に運ぶ（自己搬入）」「市の一般廃棄物収集運搬許可業者に有料で依頼する」の3つを案内しています。</li>
+          <li>許可業者によって「室内整理から」「室内からの搬出から」「ごみ置き場からの運搬のみ」と対応できる条件が違い、依頼の際は「一時多量ごみ等処理申込書」を許可業者に提出します。室内整理や室内からの搬出が伴う場合は、収集運搬処分料金とは別に業者の指定する料金がかかります。</li>
+          <li>市の許可のない回収業者は利用しないよう市は呼びかけています（高額請求のトラブルが報告されていること、古物商や産業廃棄物収集運搬業の許可では家庭ごみを回収できないこと）。</li>
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機の家電4品目は市で収集しません。購入した小売店などに引き取りを依頼するか指定引取場所へ直接搬入し、処分するときは不用品回収業者に渡さないよう市は案内しています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.nagoya.jp/kurashi/gomi/1012410/1012415.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">名古屋市「引越しや片付け、遺品整理などで一度に大量に出るごみ（一時多量ごみ）の処理」</a>、<a href="https://www.city.nagoya.jp/kurashi/gomi/1012183/1035059/1012216/1012225.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">名古屋市「家電リサイクル法対象機器（家電4品目）の処理方法」</a>（いずれも2026年12月10日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
