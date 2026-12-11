@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/kobe/";
-const UPDATED = "2026年8月12日";
-const UPDATED_ISO = "2026-08-12";
+const UPDATED = "2026年12月11日";
+const UPDATED_ISO = "2026-12-11";
 
 export const metadata: Metadata = {
   title: "神戸のゴミ屋敷片付け・不用品回収業者おすすめ4選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（神戸対応）" },
+      { k: "対応エリア", v: "全国47都道府県（神戸市の掲載業者144件）", note: "出典: https://m-ihinseiri.jp/partners/pref-28/city-group-2810/（2026年12月11日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（神戸市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/hyogo/1/（2026年12月11日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（神戸対応）" },
+      { k: "対応エリア", v: "全国47都道府県（神戸市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/hyogo/kobe（2026年12月11日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -162,9 +162,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（神戸から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "神戸市の掲載業者144件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "神戸市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "神戸市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -512,6 +512,20 @@ export default function AreaKobePage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         神戸市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/kobe/sodaigomi/" className="text-primary underline underline-offset-2">神戸市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-11 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">神戸市で家電4品目を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機の家電4品目は、大型ごみの申し込みやクリーンステーションでの収集はできません。対象は家庭用機器のみで、業務用のエアコン・冷凍ストッカーなどは家庭で使っていた場合でも対象外です。</li>
+          <li>買い換える場合は新しい製品を購入する販売店に、処分だけの場合は購入した販売店に引き取りを依頼します。販売店が分からない・閉店した場合は、大型の家電量販店または家電引取協力店に依頼します（リサイクル料金と引取運搬料金がかかります）。</li>
+          <li>自分で運べる場合は、郵便局でリサイクル料金を払って家電リサイクル券を用意し、市内の指定引取場所（西濃運輸 神戸支店・東灘区向洋町東）に持ち込めます。この場合、引取運搬料金は不要です。</li>
+          <li>市には違法な不用品回収業者に回収を依頼してトラブルになる苦情が寄せられており、「無許可」の回収業者に注意するよう呼びかけています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/shushushinai/aircondition/index.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">神戸市「エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機の処分方法」</a>（いずれも2026年12月11日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

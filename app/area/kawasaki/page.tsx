@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/kawasaki/";
-const UPDATED = "2026年11月1日";
-const UPDATED_ISO = "2026-11-01";
+const UPDATED = "2026年12月11日";
+const UPDATED_ISO = "2026-12-11";
 
 export const metadata: Metadata = {
   title: "川崎のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（川崎対応）" },
+      { k: "対応エリア", v: "全国47都道府県（川崎市の掲載業者204件）", note: "出典: https://m-ihinseiri.jp/partners/pref-14/city-group-1413/（2026年12月11日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（川崎市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/kanagawa/2/（2026年12月11日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（川崎対応）" },
+      { k: "対応エリア", v: "全国47都道府県（川崎市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/kanagawa/kawasaki（2026年12月11日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（川崎から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "川崎市の掲載業者204件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "川崎市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "川崎市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
   { slug: "otasuke-usagi", name: "お助けうさぎ", area: "13都県（川崎市は公式の即日対応エリア・25分程度）", price: "4,980円〜（税込・パック料金）", point: "即日回収・買取・清掃を一括対応" },
@@ -544,6 +544,20 @@ export default function AreaKawasakiPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         川崎市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/kawasaki/sodaigomi/" className="text-primary underline underline-offset-2">川崎市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-11 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">川崎市で収集しないもの（家電4品目・パソコン・処理困難物）（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン・テレビ・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）の家電4品目は市では収集しません。処分方法は、購入した店舗または新しく購入する店舗への引取り依頼（通販や中古店で購入した場合も引取り義務があります）、指定引取場所への持ち込み、川崎市家電リサイクル協定店への引取り依頼の3つです。</li>
+          <li>いずれの方法でもリサイクル料金がかかり、店に依頼した場合は収集運搬料金（店によって異なる）も必要です。購入した電気店が分からない場合は、生活環境事業所に相談するよう市は案内しています。</li>
+          <li>家庭用パソコンは平成15年10月から市では収集しておらず、各メーカーまたは協力事業者のリネットジャパンリサイクルが回収しています。</li>
+          <li>重さ100kg以上・長さ2m以上のもの、爆発や火災のおそれがあるもの、有害物質などの処理困難物も収集しません。消火器は販売店、オートバイ（原動機付き自転車を含む）は販売店（廃棄二輪車取扱店）に相談します。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.kawasaki.jp/kurashi/category/24-1-23-1-1-9-0-0-0-0.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">川崎市「市で収集しないもの」</a>、<a href="https://www.city.kawasaki.jp/templates/faq/300/0000013363.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">川崎市よくある質問（家電4品目の処分方法）</a>（いずれも2026年12月11日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
