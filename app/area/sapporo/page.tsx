@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/sapporo/";
-const UPDATED = "2026年11月9日";
-const UPDATED_ISO = "2026-11-09";
+const UPDATED = "2026年12月12日";
+const UPDATED_ISO = "2026-12-12";
 const PUBLISHED_ISO = "2026-08-12";
 
 export const metadata: Metadata = {
@@ -69,7 +69,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（札幌対応）" },
+      { k: "対応エリア", v: "全国47都道府県（札幌市の掲載業者61件）", note: "出典: https://m-ihinseiri.jp/partners/pref-1/city-group-110/（2026年12月12日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -96,7 +96,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（札幌市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/hokkaido/1/（2026年12月12日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -124,7 +124,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（札幌対応）" },
+      { k: "対応エリア", v: "全国47都道府県（札幌市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/hokkaido/sapporo（2026年12月12日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -190,9 +190,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（札幌から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "札幌市の掲載業者61件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "札幌市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "札幌市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -546,6 +546,20 @@ export default function AreaSapporoPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         一方、引越しや遺品の整理などで400リットルを超えるような一時的に多量のごみを一度に処理する場合は、市の許可する業者である（一財）札幌市環境事業公社（申し込み 011-219-5353）に依頼するよう札幌市は案内しており、同公社以外の業者に収集運搬を依頼することはできません。「帰省中に終わらせたい」「量が多く自分では仕分けきれない」「片付けと清掃をまとめて頼みたい」という場合は、室内の片付け・仕分けの作業を業者に頼み、出たごみは大型ごみや同公社への依頼で出す、と分けて考えてください。札幌市の大型ごみの出し方は<Link href="/area/sapporo/sodaigomi/" className="text-primary underline underline-offset-2">札幌市の大型ごみの出し方</Link>にまとめています。費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で解説しています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-12 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">札幌市で家電4品目を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機、エアコンの家電4品目は、家電リサイクル法により販売店が引き取りメーカーがリサイクルする仕組みのため、札幌市では収集しません。小型家電の無料回収場所に出すと不法投棄となり、罰則の対象になる可能性があります。</li>
+          <li>購入した販売店が分かる場合や新しい製品を買う場合は販売店へ、購入した販売店が分からない場合は家電4品目を扱っている販売店か家電回収協力店へ依頼します。いずれもリサイクル料金と収集運搬料金がかかります。販売店によっては自店で販売した製品以外を引き取らない場合があります。</li>
+          <li>自分で指定引取場所へ持ち込む場合は、事前に郵便局で家電リサイクル券に記入してリサイクル料金を振り込みます（収集運搬料金はかからず、振込手数料が別にかかります）。</li>
+          <li>家電の小売販売を行っていない不用品回収業者による回収は違法で、不法投棄につながる可能性もあるとして、市は利用しないよう呼びかけています。片付けを業者に頼む場合も、家電4品目の引き取り方法を見積もりの段階で確かめてください。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.sapporo.jp/seiso/gomi/kaden_1411/index.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">札幌市「テレビ・冷蔵庫・洗濯機・エアコンリサイクル」</a>（いずれも2026年12月12日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
