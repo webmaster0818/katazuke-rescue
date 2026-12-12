@@ -131,6 +131,7 @@ const related = [
   { href: "/kaden-recycle-shobun/", label: "家電リサイクル法対象品の処分方法", desc: "冷蔵庫・洗濯機・テレビ・エアコン" },
   { href: "/garage-katazuke/", label: "車庫・ガレージの片付け", desc: "工具・タイヤ・危険物の処分と進め方" },
   { href: "/muryou-kaishuu-chuui/", label: "「無料回収」をうたう業者の注意点", desc: "トラブルを避ける確認事項" },
+  { href: "/oil-heater-shobun/", label: "オイルヒーターの処分方法", desc: "出せる自治体・出せない自治体とメーカーの引き取り" },
 ];
 
 const faqLd = {

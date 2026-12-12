@@ -130,6 +130,7 @@ const related = [
   { href: "/pc-sumaho-data-shoukyo/", label: "パソコン・スマホのデータ消去と処分", desc: "初期化だけで手放さないための手順" },
   { href: "/kougu-diy-yohin-shobun/", label: "工具・DIY用品・塗料の整理と処分", desc: "電動工具のバッテリーの扱い" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可・資格の確認方法", desc: "依頼前に確かめること" },
+  { href: "/soujiki-shobun/", label: "掃除機の処分方法", desc: "充電池の外し方と粗大ごみの手数料" },
 ];
 
 const faqLd = {

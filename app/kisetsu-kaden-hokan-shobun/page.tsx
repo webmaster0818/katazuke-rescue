@@ -123,6 +123,7 @@ const related = [
   { href: "/koromogae-shunou-shikumika/", label: "衣替えの収納を仕組み化", desc: "季節ごとの入れ替えを効率化" },
   { href: "/oshiire-closet-seiri/", label: "押し入れ・クローゼットの整理", desc: "奥行きのある収納の使い方" },
   { href: "/aircon-torihazushi-shobun/", label: "エアコンの取り外しと処分", desc: "依頼先と段取りの確認" },
+  { href: "/oil-heater-shobun/", label: "オイルヒーターの処分方法", desc: "出せる自治体・出せない自治体とメーカーの引き取り" },
 ];
 
 const faqLd = {

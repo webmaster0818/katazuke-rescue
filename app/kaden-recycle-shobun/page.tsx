@@ -128,6 +128,8 @@ const related = [
   { href: "/service/fuyohin/", label: "不用品回収業者の選び方", desc: "家電を含む一括回収の依頼方法" },
   { href: "/area/tokyo/", label: "東京の不用品回収業者おすすめ", desc: "東京から依頼できる業者の比較" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
+  { href: "/denshi-range-shobun/", label: "電子レンジの処分方法", desc: "9市区の手数料とオーブンレンジとの違い" },
+  { href: "/soujiki-shobun/", label: "掃除機の処分方法", desc: "充電池の外し方と粗大ごみの手数料" },
 ];
 
 const faqLd = {

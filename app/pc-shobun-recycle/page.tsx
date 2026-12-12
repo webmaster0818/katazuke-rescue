@@ -172,6 +172,7 @@ const related: Related[] = [
   { href: "/kaden-recycle-ryokin-maker/", label: "家電リサイクル料金のメーカー別一覧", desc: "エアコン・テレビ・冷蔵庫・洗濯機" },
   { href: "/digital-ihin-seiri/", label: "デジタル遺品の整理", desc: "故人のパソコン・スマホの扱い" },
   { href: "/cable-gadget-haisen-seiri/", label: "ケーブル・ガジェットの整理", desc: "周辺機器や配線の片付け" },
+  { href: "/printer-shobun/", label: "プリンターの処分方法", desc: "大きさによる区分とデータの初期化" },
 ];
 
 export default function Page() {

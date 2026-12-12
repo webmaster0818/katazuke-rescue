@@ -122,6 +122,7 @@ const related = [
   { href: "/oshiire-closet-seiri/", label: "押し入れ・クローゼットの整理", desc: "すべて出すから戻すまで" },
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分", desc: "学習机・ベッドの手放し方" },
   { href: "/katazuke-rebound-boushi/", label: "片付けのリバウンド防止", desc: "空いた部屋を保つ仕組み" },
+  { href: "/gakushuzukue-shobun/", label: "学習机の処分方法", desc: "8市区の手数料と椅子・上棚の数え方" },
 ];
 
 const faqLd = {
