@@ -3,6 +3,7 @@ import type { Source } from "@/components/ArticleParts";
 // 品目別の処分ガイドで共通して使う公式ページ（2026-12-13 確認）
 export const CHECKED = "2026年12月13日";
 export const CHECKED_1214 = "2026年12月14日";
+export const CHECKED_1215 = "2026年12月15日";
 export const SRC = {
   shinjukuFee: { label: "粗大ごみの処理手数料一覧", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_05_00001.html" },
   shinjukuRule: { label: "粗大ごみの出し方", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00016.html" },
@@ -32,6 +33,14 @@ export const SRC = {
   saitamaRule: { label: "粗大ごみの出し方", org: "さいたま市", url: "https://www.city.saitama.lg.jp/001/006/010/003/p072165.html" },
   takasakiRule: { label: "粗大ごみの出し方", org: "高崎市", url: "https://www.city.takasaki.gunma.jp/page/4935.html" },
   takamatsuRule: { label: "臨時ごみ・粗大ごみの出し方", org: "高松市", url: "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/gomi/rinjisodai/dashikata.html" },
+  kobeA: { label: "品目 あ行", org: "神戸市", url: "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/hayamihyo/c02_a.html" },
+  osakaHinmoku: { label: "品目別収集区分一覧表（50音順）", org: "大阪市", url: "https://www.city.osaka.lg.jp/kankyo/page/0000201907.html" },
+  osakaKyoten: { label: "乾電池・リチウムイオン電池等・蛍光灯管・使用済小型家電等の拠点回収", org: "大阪市", url: "https://www.city.osaka.lg.jp/kankyo/page/0000009050.html" },
+  nagoyaSearch: { label: "ごみ・資源分別検索", org: "名古屋市", url: "https://www.city.nagoya.jp/kurashi/gomi/1012183/1035233.html" },
+  fukuokaRare: { label: "小型電子機器と小型充電式電池を回収しています！", org: "福岡市", url: "https://www.city.fukuoka.lg.jp/kankyo/jigyokeigomi/life/raremetals.html" },
+  kyotoBatt: { label: "リチウムイオン電池などの正しい捨て方", org: "京都市", url: "https://www.city.kyoto.lg.jp/kankyo/page/0000353568.html" },
+  sapporoKogata: { label: "小型家電の無料回収", org: "札幌市", url: "https://www.city.sapporo.jp/s066/71438.html" },
+  kawasakiBatt: { label: "充電式電池（リチウムイオン電池、モバイルバッテリー等）の出し方", org: "川崎市", url: "https://www.city.kawasaki.jp/300/page/0000176397.html" },
   kogataLaw: { label: "使用済小型電子機器等の再資源化の促進に関する法律施行令（対象品目）", org: "e-Gov法令検索", url: "https://laws.e-gov.go.jp/law/425CO0000000045" },
   kadenLaw: { label: "特定家庭用機器再商品化法施行令（家電リサイクル法の対象4品目）", org: "e-Gov法令検索", url: "https://laws.e-gov.go.jp/law/410CO0000000378" },
   envKyoka: { label: "廃棄物の処分に「無許可」の回収業者を利用しないでください！", org: "環境省", url: "https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html" },

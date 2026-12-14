@@ -122,6 +122,7 @@ const related = [
   { href: "/service/fuyohin/", label: "不用品回収業者の選び方", desc: "搬出から処分まで任せられる業者" },
   { href: "/guide/illegal-dumping/", label: "違法業者の見分け方", desc: "無許可回収のリスクと確認事項" },
   { href: "/area/tokyo/", label: "東京の片付け業者比較", desc: "東京から依頼できる業者の比較" },
+  { href: "/denshi-piano-shobun/", label: "電子ピアノの処分方法", desc: "6市の粗大ごみ手数料と重さの上限" },
 ];
 
 const faqLd = {

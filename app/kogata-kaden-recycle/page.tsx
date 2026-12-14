@@ -134,6 +134,7 @@ const related = [
   { href: "/denshi-range-shobun/", label: "電子レンジの処分方法", desc: "9市区の手数料とオーブンレンジとの違い" },
   { href: "/printer-shobun/", label: "プリンターの処分方法", desc: "大きさによる区分とデータの初期化" },
   { href: "/suihanki-shobun/", label: "炊飯器の処分方法", desc: "大きさによる区分と内釜の分け方" },
+  { href: "/earphone-sutekata/", label: "イヤホンの捨て方", desc: "有線とワイヤレスで違う出し方" },
 ];
 
 const faqLd = {

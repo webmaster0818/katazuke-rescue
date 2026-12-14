@@ -122,6 +122,7 @@ const related = [
   { href: "/irui-seiri/", label: "衣類の整理・処分", desc: "増えすぎた服を手放す基準" },
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分ガイド", desc: "運べない家具の搬出と処分" },
   { href: "/minimalist-hajimekata/", label: "ミニマリストの始め方", desc: "物を増やさない暮らしの入り口" },
+  { href: "/ishou-case-shobun/", label: "衣装ケースの処分方法", desc: "8市区の粗大ごみ手数料と出せる大きさ" },
 ];
 
 const faqLd = {

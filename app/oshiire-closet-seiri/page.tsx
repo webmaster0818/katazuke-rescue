@@ -123,6 +123,7 @@ const related = [
   { href: "/kabi-seisou/", label: "カビの掃除", desc: "発生を抑える手入れと再発防止" },
   { href: "/futon-mattress-shobun/", label: "布団・マットレスの処分", desc: "かさばる寝具の手放し方" },
   { href: "/bag-kaban-seiri-shobun/", label: "バッグ・かばんの整理と処分", desc: "残す基準と素材別の処分の考え方" },
+  { href: "/hanger-sutekata/", label: "ハンガーの捨て方", desc: "素材で分かれる5市の区分" },
 ];
 
 const faqLd = {

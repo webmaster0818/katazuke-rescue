@@ -124,6 +124,7 @@ const related = [
   { href: "/service/katazuke-daikou/", label: "片付け代行サービスの選び方", desc: "仕分けから任せられるサービスの比較" },
   { href: "/kimono-wafuku-seiri/", label: "着物・和服の整理と処分", desc: "残す着物の決め方と手放すルート" },
   { href: "/sentakumono-yama-katazuke/", label: "洗濯物・衣類の山の片付け", desc: "山ができる仕組みと崩す手順" },
+  { href: "/hanger-sutekata/", label: "ハンガーの捨て方", desc: "素材で分かれる5市の区分" },
 ];
 
 const faqLd = {

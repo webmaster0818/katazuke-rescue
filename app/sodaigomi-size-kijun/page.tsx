@@ -140,6 +140,7 @@ const related = [
   { href: "/jiko-hannyu-shobun/", label: "ごみ処理施設への自己搬入", desc: "持ち込み処分が向く場面" },
   { href: "/fuyohin-list-tsukurikata/", label: "不用品リストの作り方", desc: "書き出す項目と見積もりへの活かし方" },
   { href: "/jichitai-gyousha-tsukaiwake/", label: "自治体回収と業者回収の使い分け", desc: "どちらに依頼すべきかの判断基準" },
+  { href: "/tatami-shobun/", label: "畳の処分方法", desc: "6市区の手数料と軽量畳・半畳の扱い" },
 ];
 
 const faqLd = {

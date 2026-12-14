@@ -122,6 +122,7 @@ const related = [
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分ガイド", desc: "運べない家具の搬出と処分" },
   { href: "/sodaigomi-moushikomi-nagare/", label: "粗大ごみ申し込みの流れ", desc: "申し込みから収集日までの手順" },
   { href: "/jikka-katazuke/", label: "実家の片付け", desc: "親の家をまとめて片付ける進め方" },
+  { href: "/denshi-piano-shobun/", label: "電子ピアノの処分方法", desc: "6市の粗大ごみ手数料と重さの上限" },
 ];
 
 const faqLd = {
