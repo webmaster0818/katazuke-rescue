@@ -133,6 +133,7 @@ const related = [
   { href: "/sumaho-keitai-shobun/", label: "スマホ・携帯電話の処分方法", desc: "携帯ショップの無償回収（MRN）" },
   { href: "/denshi-range-shobun/", label: "電子レンジの処分方法", desc: "9市区の手数料とオーブンレンジとの違い" },
   { href: "/printer-shobun/", label: "プリンターの処分方法", desc: "大きさによる区分とデータの初期化" },
+  { href: "/suihanki-shobun/", label: "炊飯器の処分方法", desc: "大きさによる区分と内釜の分け方" },
 ];
 
 const faqLd = {

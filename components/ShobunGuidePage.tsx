@@ -47,6 +47,7 @@ export default function ShobunGuidePage({
   sources,
   related,
   note,
+  label = "品目別の処分ガイド",
 }: {
   title: string;
   desc: string;
@@ -61,6 +62,7 @@ export default function ShobunGuidePage({
   sources: Source[];
   related: Related[];
   note: string;
+  label?: string;
 }) {
   const tail = [
     { id: "faq", title: "よくある質問" },
@@ -74,7 +76,7 @@ export default function ShobunGuidePage({
       <JsonLd title={title} desc={desc} path={path} crumb={crumb} faqs={faqs} published={published} updated={published} />
       <Breadcrumb items={[{ label: crumb }]} />
       <header className="mt-2">
-        <ArticleHeader label="品目別の処分ガイド" title={title} published={published} updated={published} />
+        <ArticleHeader label={label} title={title} published={published} updated={published} />
         {lead}
       </header>
       <Summary points={points} />

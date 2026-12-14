@@ -122,6 +122,7 @@ const related = [
   { href: "/katazuke-junban/", label: "部屋を片付ける順番", desc: "挫折しない片付けの手順" },
   { href: "/review/kurashi-market/", label: "くらしのマーケットの評判", desc: "クリーニング業者を口コミで比較" },
   { href: "/area/tokyo/", label: "東京の片付け業者比較", desc: "東京から依頼できる業者の比較" },
+  { href: "/gas-konro-shobun/", label: "ガスコンロの処分方法", desc: "9市区の手数料と電池の外し方" },
 ];
 
 const faqLd = {

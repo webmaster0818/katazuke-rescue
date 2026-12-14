@@ -123,6 +123,7 @@ const related = [
   { href: "/genkan-getabako-seiri/", label: "玄関・下駄箱の片付け", desc: "靴と外まわり用品を減らす基準" },
   { href: "/shuno-goods-tebanashi/", label: "収納用品の買いすぎへの対処", desc: "収納用品が増えると片付かなくなる理由" },
   { href: "/kutsu-collection-seiri/", label: "靴・スニーカーのコレクションの整理", desc: "箱のまま眠る靴の残し方と手放し方" },
+  { href: "/suitcase-shobun/", label: "スーツケースの処分方法", desc: "8市区の手数料と家庭ごみで出せる大きさ" },
 ];
 
 const faqLd = {

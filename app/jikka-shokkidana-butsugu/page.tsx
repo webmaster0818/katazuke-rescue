@@ -122,6 +122,7 @@ const related = [
   { href: "/oya-settoku-katazuke/", label: "親への声かけと進め方", desc: "本人を尊重しながら促す方法" },
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分", desc: "運べない家具の搬出と選択肢" },
   { href: "/ihin-katamiwake-susumekata/", label: "形見分けの進め方", desc: "時期・順番・渡し方の考え方" },
+  { href: "/shokkidana-shobun/", label: "食器棚の処分方法", desc: "大きさで変わる手数料の試算" },
 ];
 
 const faqLd = {
