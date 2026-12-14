@@ -124,6 +124,7 @@ const related = [
   { href: "/oshiire-closet-seiri/", label: "押し入れ・クローゼットの整理", desc: "奥行きのある収納の使い方" },
   { href: "/aircon-torihazushi-shobun/", label: "エアコンの取り外しと処分", desc: "依頼先と段取りの確認" },
   { href: "/oil-heater-shobun/", label: "オイルヒーターの処分方法", desc: "出せる自治体・出せない自治体とメーカーの引き取り" },
+  { href: "/kotatsu-shobun/", label: "こたつの処分方法", desc: "8市区の手数料と天板・こたつ布団の数え方" },
 ];
 
 const faqLd = {

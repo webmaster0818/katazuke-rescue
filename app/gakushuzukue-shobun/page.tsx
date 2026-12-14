@@ -127,6 +127,7 @@ const related: Related[] = [
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/sodaigomi-size-kijun/", label: "粗大ごみになる大きさの基準", desc: "解体・切断して出す前の確認" },
   { href: "/recycle-shop-kaitori-heiyou/", label: "片付けと買取の併用", desc: "リサイクルショップ・買取サービス" },
+  { href: "/isu-shobun/", label: "椅子の処分方法", desc: "8市区の手数料と座椅子・回転いすの区分" },
 ];
 
 export default function Page() {

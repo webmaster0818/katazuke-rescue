@@ -135,6 +135,8 @@ const related = [
   { href: "/printer-shobun/", label: "プリンターの処分方法", desc: "大きさによる区分とデータの初期化" },
   { href: "/suihanki-shobun/", label: "炊飯器の処分方法", desc: "大きさによる区分と内釜の分け方" },
   { href: "/earphone-sutekata/", label: "イヤホンの捨て方", desc: "有線とワイヤレスで違う出し方" },
+  { href: "/kuuki-seijouki-shobun/", label: "空気清浄機の処分方法", desc: "8市区の手数料と小型家電回収" },
+  { href: "/ceiling-light-shobun/", label: "シーリングライトの処分方法", desc: "8市区の照明器具の手数料と蛍光管の外し方" },
 ];
 
 const faqLd = {
