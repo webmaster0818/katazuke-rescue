@@ -100,6 +100,8 @@ const related: Related[] = [
   { href: "/ishou-case-shobun/", label: "衣装ケースの処分方法", desc: "8市区の手数料と出せる大きさ" },
   { href: "/koromogae-shunou-shikumika/", label: "衣替えの収納仕組み化", desc: "衣替えの手間を減らす収納の工夫" },
   { href: "/sodaigomi-size-kijun/", label: "粗大ごみになる大きさの基準", desc: "自治体ごとの違いと解体前の確認" },
+  { href: "/kasa-shobun/", label: "傘の処分方法", desc: "9市区の区分と袋からはみ出すときの出し方" },
+  { href: "/monohoshizao-shobun/", label: "物干し竿の処分方法", desc: "9市区の手数料と長さの制限" },
 ];
 
 export default function Page() {

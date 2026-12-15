@@ -137,6 +137,7 @@ const related = [
   { href: "/earphone-sutekata/", label: "イヤホンの捨て方", desc: "有線とワイヤレスで違う出し方" },
   { href: "/kuuki-seijouki-shobun/", label: "空気清浄機の処分方法", desc: "8市区の手数料と小型家電回収" },
   { href: "/ceiling-light-shobun/", label: "シーリングライトの処分方法", desc: "8市区の照明器具の手数料と蛍光管の外し方" },
+  { href: "/dryer-shobun/", label: "ドライヤーの処分方法", desc: "7市の区分と回収ボックスに入る大きさ" },
 ];
 
 const faqLd = {

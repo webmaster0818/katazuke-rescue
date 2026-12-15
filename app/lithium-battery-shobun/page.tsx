@@ -132,6 +132,7 @@ const related = [
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可・資格の確認方法", desc: "依頼前に確かめること" },
   { href: "/soujiki-shobun/", label: "掃除機の処分方法", desc: "充電池の外し方と粗大ごみの手数料" },
   { href: "/earphone-sutekata/", label: "イヤホンの捨て方", desc: "有線とワイヤレスで違う出し方" },
+  { href: "/dendou-jitensha-shobun/", label: "電動自転車の処分方法", desc: "11市区の手数料とバッテリーの扱い" },
 ];
 
 const faqLd = {

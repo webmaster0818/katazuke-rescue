@@ -123,6 +123,7 @@ const related = [
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分ガイド", desc: "運べない家具の搬出と処分" },
   { href: "/minimalist-hajimekata/", label: "ミニマリストの始め方", desc: "物を増やさない暮らしの入り口" },
   { href: "/ishou-case-shobun/", label: "衣装ケースの処分方法", desc: "8市区の粗大ごみ手数料と出せる大きさ" },
+  { href: "/color-box-shobun/", label: "カラーボックスの処分方法", desc: "9市区の手数料と3段サイズの試算" },
 ];
 
 const faqLd = {

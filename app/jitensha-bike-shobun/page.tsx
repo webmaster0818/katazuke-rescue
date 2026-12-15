@@ -142,6 +142,7 @@ const related = [
   { href: "/recycle-shop-kaitori-heiyou/", label: "買取サービスの併用", desc: "売れる物は売って負担を減らす" },
   { href: "/fuyohin-shobun-route/", label: "不用品の処分ルート", desc: "処分方法の選び方を詳しく" },
   { href: "/kuruma-shanai-seiri/", label: "車内・カー用品の整理と処分", desc: "トランクの荷物と使わないカー用品の手放し方" },
+  { href: "/dendou-jitensha-shobun/", label: "電動自転車の処分方法", desc: "11市区の手数料とバッテリーの扱い" },
 ];
 
 const faqLd = {

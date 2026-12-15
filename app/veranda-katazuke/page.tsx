@@ -108,6 +108,7 @@ const related = [
   { href: "/guide/municipal-service/", label: "自治体サービス活用ガイド", desc: "自治体の収集制度を上手に使う方法" },
   { href: "/taikyo-katazuke/", label: "退去前の片付けの段取り", desc: "ベランダも含めた退去準備の進め方" },
   { href: "/mado-amido-sash-seisou/", label: "窓・網戸・サッシの掃除手順", desc: "汚れの種類別の落とし方" },
+  { href: "/monohoshizao-shobun/", label: "物干し竿の処分方法", desc: "9市区の手数料と長さの制限" },
 ];
 
 const faqLd = {

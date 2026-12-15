@@ -103,6 +103,7 @@ const related: Related[] = [
   { href: "/cable-gadget-haisen-seiri/", label: "ケーブル・充電器・古いガジェットの整理", desc: "配線まわりと使わない機器の手放し方" },
   { href: "/printer-shobun/", label: "プリンターの処分方法", desc: "大きさで変わる区分と手数料" },
   { href: "/bunbetsu-muzukashii-gomi/", label: "分別が難しいごみ", desc: "スプレー缶・電池などの考え方" },
+  { href: "/dryer-shobun/", label: "ドライヤーの処分方法", desc: "7市の区分と回収ボックスに入る大きさ" },
 ];
 
 export default function Page() {

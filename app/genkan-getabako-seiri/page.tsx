@@ -124,6 +124,7 @@ const related = [
   { href: "/katazuke-rebound-boushi/", label: "片付けのリバウンド防止", desc: "散らからない状態を保つ仕組み" },
   { href: "/bag-kaban-seiri-shobun/", label: "バッグ・かばんの整理と処分", desc: "残す基準と素材別の処分の考え方" },
   { href: "/kutsu-collection-seiri/", label: "靴・スニーカーのコレクションの整理", desc: "箱のまま眠る靴の残し方と手放し方" },
+  { href: "/kasa-shobun/", label: "傘の処分方法", desc: "9市区の区分と袋からはみ出すときの出し方" },
 ];
 
 const faqLd = {
