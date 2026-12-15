@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/kitakyushu/";
-const UPDATED = "2026年8月12日";
-const UPDATED_ISO = "2026-08-12";
+const UPDATED = "2026年12月15日";
+const UPDATED_ISO = "2026-12-15";
 
 export const metadata: Metadata = {
   title: "北九州のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（北九州対応）" },
+      { k: "対応エリア", v: "全国47都道府県（北九州市の掲載業者47件）", note: "出典: https://m-ihinseiri.jp/partners/pref-40/city-group-4010/（2026年12月15日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（北九州市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/fukuoka/1/（2026年12月15日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（北九州対応）" },
+      { k: "対応エリア", v: "全国47都道府県（北九州市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/fukuoka/kitakyushu（2026年12月15日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（北九州から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "北九州市の掲載業者47件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "北九州市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "北九州市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -539,6 +539,20 @@ export default function AreaKitakyushuPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         北九州市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/kitakyushu/sodaigomi/" className="text-primary underline underline-offset-2">北九州市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-15 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">北九州市で家電4品目を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ（プロジェクション式など一部を除く）、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、市による回収・処分を行っていません。</li>
+          <li>以前購入した販売店か買い換えた販売店に引き取りを依頼します。どちらにも当てはまらず引取り先がない場合は、代わりに引き取る「家電リサイクル協力店」を利用できます（市が協力店の一覧を公開しています）。</li>
+          <li>販売店や協力店に引き渡すときはリサイクル料金と収集運搬料金がかかり、収集運搬料金は店ごとに異なります。まだ十分使える製品はリサイクルショップでの買い取りも案内されています。</li>
+          <li>自分で運ぶ場合は事前に郵便局でリサイクル料金を払い込み、市内の指定引取場所 西日本家電リサイクル株式会社（若松区響町）に持ち込みます（収集運搬料金は不要・別途振込手数料）。無許可の家電無料回収業者は利用しないよう市は呼びかけています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.kitakyushu.lg.jp/contents/01100018.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">北九州市「家電4品目の処分方法について（家電リサイクル法）」</a>（いずれも2026年12月15日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

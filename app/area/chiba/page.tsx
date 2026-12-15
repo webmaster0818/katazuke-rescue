@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/chiba/";
-const UPDATED = "2026年8月12日";
-const UPDATED_ISO = "2026-08-12";
+const UPDATED = "2026年12月15日";
+const UPDATED_ISO = "2026-12-15";
 
 export const metadata: Metadata = {
   title: "千葉のゴミ屋敷片付け・不用品回収業者おすすめ2選【2026年版】",
@@ -70,7 +70,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（千葉対応）" },
+      { k: "対応エリア", v: "全国47都道府県（千葉市の掲載業者176件）", note: "出典: https://m-ihinseiri.jp/partners/pref-12/city-group-1210/（2026年12月15日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -108,10 +108,10 @@ const companies: AreaCompany[] = [
 
 // 比較表（7社・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "千葉市の掲載業者176件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
   { slug: "blue-clean", name: "ブルークリーン", area: "全国（FC店を含む施工パートナー27社）", price: "見積もりで確認（公式に料金表なし）", point: "特殊清掃〜原状回復まで一貫対応" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "千葉市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "千葉市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
   { slug: "otasuke-usagi", name: "お助けうさぎ", area: "関東・山梨・長野・静岡・愛知・岐阜・福島の13都県", price: "4,980円〜（税込・パック料金）", point: "回収・買取・清掃を一括対応" },
@@ -460,6 +460,20 @@ export default function AreaChibaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         千葉市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/chiba/sodaigomi/" className="text-primary underline underline-offset-2">千葉市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-15 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">千葉市で家電4品目・パソコンを処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ（ブラウン管・液晶・プラズマ・有機EL）、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は市では収集しません。買い替えのときや買ったお店が近くにあるときは買ったお店に、買ったお店が近くにない・廃業している・どこで買ったか分からないときは千葉市一般廃棄物処理業許可業者に引き取りを依頼します（リサイクル料金と収集運搬費用がかかります）。</li>
+          <li>自分で運ぶ場合のリサイクル料金の支払方法や指定引取場所は、家電リサイクル券センター（0120-319-640）に問い合わせるよう市は案内しています。</li>
+          <li>家庭用パソコン（本体とディスプレイ）も市では収集せず、国の認定事業者の宅配回収、市施設の回収ボックス（投入口 縦15cm×横30cmに入るもの）、メーカーまたはパソコン3R推進協会などによる回収を利用します。プリンター等の周辺機器は粗大ごみや不燃ごみとして出せます。</li>
+          <li>千葉市では、一般廃棄物収集運搬業の許可を持つ業者でも、一時多量ごみや適正処理困難物などの特別な場合を除き家庭からの不用品回収は認めておらず、許可業者がスピーカー放送などで巡回収集をすることはないとしています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.chiba.jp/kankyo/junkan/shushugyomu/syusyushinai.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">千葉市「市で収集しないもの」</a>（いずれも2026年12月15日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

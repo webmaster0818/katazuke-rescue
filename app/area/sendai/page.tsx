@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/sendai/";
-const UPDATED = "2026年8月12日";
-const UPDATED_ISO = "2026-08-12";
+const UPDATED = "2026年12月15日";
+const UPDATED_ISO = "2026-12-15";
 
 export const metadata: Metadata = {
   title: "仙台のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（仙台対応）" },
+      { k: "対応エリア", v: "全国47都道府県（仙台市の掲載業者24件）", note: "出典: https://m-ihinseiri.jp/partners/pref-4/city-group-410/（2026年12月15日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（仙台市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/miyagi/1/（2026年12月15日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -123,7 +123,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "費用", v: "見積もり依頼は無料" },
       { k: "見積もり", v: "最大5社の見積もりを比較可能" },
-      { k: "対応エリア", v: "全国47都道府県（仙台対応）" },
+      { k: "対応エリア", v: "全国47都道府県（仙台市の不用品回収ページあり）", note: "出典: https://meetsmore.com/services/unwanted-item-pick-up/miyagi/sendai（2026年12月15日確認）" },
       { k: "運営会社", v: "株式会社ミツモア（東京都中央区）" },
       { k: "特徴", v: "チャットで業者と直接相談可能" },
     ],
@@ -189,9 +189,9 @@ const companies: AreaCompany[] = [
 
 // 比較表（仙台から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
-  { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "仙台市の掲載業者24件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "仙台市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "mitsumoa", name: "ミツモア", area: "仙台市の依頼ページあり", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
 ];
@@ -539,6 +539,20 @@ export default function AreaSendaiPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         仙台市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/sendai/sodaigomi/" className="text-primary underline underline-offset-2">仙台市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-15 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">仙台市で家電4品目を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ（ブラウン管式・液晶式・プラズマ式・有機EL）、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は市で収集しないもので、販売店などに引き取りを依頼するか、自分で指定引取場所に運びます。有機ELテレビは令和6年4月1日から対象に加わりました。</li>
+          <li>引き取りの依頼先は、買い替えなら新しく購入した家電販売店、過去に購入した店舗が分かる場合はその販売店、どちらもできない場合は仙台市の地域ごとの許可業者です。費用はリサイクル料金と収集運搬料金で、収集運搬料金は依頼先により異なります。</li>
+          <li>自分で運ぶ場合は、郵便局の家電リサイクル券でリサイクル料金を振り込み、家電と券を指定引取場所に持ち込みます（費用はリサイクル料金と振込手数料）。</li>
+          <li>市内の指定引取場所は、株式会社庄子専助商店（宮城野区日の出町）とNX東北トラック株式会社 宮城野取扱所（宮城野区苦竹）の2か所です。受付時間や休業日は持ち込む前に各指定引取場所に確認するよう市は案内しています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.sendai.jp/haiki-shido/kurashi/machi/genryo/gomi/wakekata/4hinmoku.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">仙台市「市で収集しないものの相談先（家電4品目）」</a>（いずれも2026年12月15日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
