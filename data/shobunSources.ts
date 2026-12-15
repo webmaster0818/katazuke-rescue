@@ -4,6 +4,7 @@ import type { Source } from "@/components/ArticleParts";
 export const CHECKED = "2026年12月13日";
 export const CHECKED_1214 = "2026年12月14日";
 export const CHECKED_1215 = "2026年12月15日";
+export const CHECKED_1216 = "2026年12月16日";
 export const SRC = {
   shinjukuFee: { label: "粗大ごみの処理手数料一覧", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_05_00001.html" },
   shinjukuRule: { label: "粗大ごみの出し方", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00016.html" },
@@ -51,6 +52,12 @@ export const SRC = {
   sapporoJiten: { label: "家庭ごみ五十音分別辞典", org: "札幌市", url: "https://www.city.sapporo.jp/seiso/bunbetsu/index.html" },
   kogataLaw: { label: "使用済小型電子機器等の再資源化の促進に関する法律施行令（対象品目）", org: "e-Gov法令検索", url: "https://laws.e-gov.go.jp/law/425CO0000000045" },
   kadenLaw: { label: "特定家庭用機器再商品化法施行令（家電リサイクル法の対象4品目）", org: "e-Gov法令検索", url: "https://laws.e-gov.go.jp/law/410CO0000000378" },
+  sendaiMa: { label: "五十音で引くワケ方事典（マ行、ヤ行、ラ行、ワ行）", org: "仙台市", url: "https://www.city.sendai.jp/haiki-shido/kurashi/machi/genryo/gomi/yobi/gojuon-ma.html" },
+  sendaiRule: { label: "粗大ごみの出し方・受付", org: "仙台市", url: "https://www.city.sendai.jp/haiki-kanri/kurashi/machi/genryo/gomi/wakekata/sodaigomi.html" },
+  kobeRa: { label: "品目 ら行", org: "神戸市", url: "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/hayamihyo/c03_ra.html" },
+  toyonaka: { label: "粗大ごみインターネット申込み受付品目一覧", org: "豊中市", url: "https://www.city.toyonaka.osaka.jp/kurashi/gomi_risaikuru_bika/bunbetsu_dashikata/sodaigomi_dashikata.files/2026.3sodai.htm" },
+  nishinomiya: { label: "粗大（大型）ごみ料金表", org: "西宮市", url: "https://www.nishi.or.jp/kurashi/gomi/gominoshushu/seikatsugomi/ryokinhyo.html" },
+  recall: { label: "リコール情報サイト", org: "消費者庁", url: "https://www.recall.caa.go.jp/" },
   envKyoka: { label: "廃棄物の処分に「無許可」の回収業者を利用しないでください！", org: "環境省", url: "https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html" },
 } satisfies Record<string, Source>;
 

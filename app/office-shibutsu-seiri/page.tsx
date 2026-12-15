@@ -122,6 +122,7 @@ const related = [
   { href: "/hikkoshi-mae-danshari/", label: "引っ越し前の断捨離", desc: "転勤・引っ越し前に荷物を減らす" },
   { href: "/review/kurashi-market/", label: "くらしのマーケットの評判", desc: "地域の業者を比較して選べるサービス" },
   { href: "/area/tokyo/", label: "東京の片付け業者比較", desc: "東京から依頼できる業者の比較" },
+  { href: "/locker-shobun/", label: "ロッカーの処分方法", desc: "9市区の区分と事業所の物の扱い" },
 ];
 
 const faqLd = {

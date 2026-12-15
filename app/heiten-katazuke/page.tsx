@@ -122,6 +122,7 @@ const related = [
   { href: "/guide/illegal-dumping/", label: "違法業者の見分け方", desc: "許可のない回収業者を避けるための確認事項" },
   { href: "/service/fuyohin/", label: "不用品回収業者の選び方と料金比較", desc: "許可の確認と料金の比べ方" },
   { href: "/area/fukuoka/", label: "福岡の片付け業者比較", desc: "福岡で依頼できる業者の比較" },
+  { href: "/locker-shobun/", label: "ロッカーの処分方法", desc: "9市区の区分と事業所の物の扱い" },
 ];
 
 const faqLd = {

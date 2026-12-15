@@ -99,6 +99,7 @@ const related: Related[] = [
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可の確認方法", desc: "一般廃棄物の許可の見方" },
   { href: "/kotatsu-shobun/", label: "こたつの処分方法", desc: "8市区の手数料と天板・こたつ布団の数え方" },
+  { href: "/kashitsuki-shobun/", label: "加湿器の処分方法", desc: "12市区の区分とフィルターの捨て方" },
 ];
 
 export default function Page() {

@@ -125,6 +125,7 @@ const related = [
   { href: "/aircon-torihazushi-shobun/", label: "エアコンの取り外しと処分", desc: "依頼先と段取りの確認" },
   { href: "/oil-heater-shobun/", label: "オイルヒーターの処分方法", desc: "出せる自治体・出せない自治体とメーカーの引き取り" },
   { href: "/kotatsu-shobun/", label: "こたつの処分方法", desc: "8市区の手数料と天板・こたつ布団の数え方" },
+  { href: "/kashitsuki-shobun/", label: "加湿器の処分方法", desc: "12市区の区分とフィルターの捨て方" },
 ];
 
 const faqLd = {

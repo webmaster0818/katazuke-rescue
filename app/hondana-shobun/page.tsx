@@ -127,6 +127,7 @@ const related: Related[] = [
   { href: "/sodaigomi-ken-konbini/", label: "粗大ごみ処理券はコンビニで買える？", desc: "8市区の取扱店と注意点" },
   { href: "/isu-shobun/", label: "椅子の処分方法", desc: "8市区の手数料と座椅子・回転いすの区分" },
   { href: "/color-box-shobun/", label: "カラーボックスの処分方法", desc: "9市区の手数料と3段サイズの試算" },
+  { href: "/tv-dai-shobun/", label: "テレビ台の処分方法", desc: "幅別の手数料とテレビ本体との分け方" },
 ];
 
 export default function Page() {
