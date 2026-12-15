@@ -140,6 +140,7 @@ const related = [
   { href: "/gomidashi-rule-soudan/", label: "ごみ出しのルールが守れないときの相談先", desc: "溜め込む前にできること" },
   { href: "/oya-settoku-katazuke/", label: "物を捨てない親への片付けの声かけ", desc: "説得ではなく対話で進める方法" },
   { href: "/service/gomiyashiki/", label: "ゴミ屋敷片付けサービス", desc: "業者に依頼する場合の流れ" },
+  { href: "/gomiyashiki-okane-nai/", label: "ゴミ屋敷を片付けるお金がないとき", desc: "手数料の減免と公的な支援" },
 ];
 
 const faqLd = {

@@ -123,6 +123,8 @@ const related = [
   { href: "/cost/price/", label: "片付け・不用品回収の費用相場", desc: "業者に頼む場合の費用の考え方" },
   { href: "/dokuritsu-go-kodomobeya/", label: "独立後の子ども部屋の整理", desc: "本人の荷物の扱いと部屋の使い道の決め方" },
   { href: "/suigin-keikoutou-shobun/", label: "蛍光灯・水銀体温計の処分", desc: "割らずに出す方法と割れたときの対処" },
+  { href: "/gomiyashiki-jikka/", label: "実家がゴミ屋敷のときの対応", desc: "親への伝え方・相談先・費用の減免" },
+  { href: "/mishin-shobun/", label: "ミシンの処分方法", desc: "卓上型・足踏み式の手数料と椅子の扱い" },
 ];
 
 const faqLd = {

@@ -122,6 +122,7 @@ const related = [
   { href: "/kodomo-sakuhin-seiri/", label: "子どもの作品の整理", desc: "残す物と写真に残す物の分け方" },
   { href: "/ihin-katamiwake-susumekata/", label: "遺品の形見分けの進め方", desc: "気持ちの整理と分け方" },
   { href: "/shuno-goods-tebanashi/", label: "収納用品の買いすぎへの対処", desc: "収納用品が増えると片付かなくなる理由" },
+  { href: "/mishin-shobun/", label: "ミシンの処分方法", desc: "卓上型・足踏み式の手数料と椅子の扱い" },
 ];
 
 const faqLd = {

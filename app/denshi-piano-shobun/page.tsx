@@ -105,6 +105,7 @@ const related: Related[] = [
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分方法", desc: "運べない家具の搬出と処分の選択肢" },
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可の確認方法", desc: "一般廃棄物の許可の見方" },
+  { href: "/keyboard-shobun/", label: "キーボードの処分方法", desc: "持ち運べる鍵盤楽器の手数料" },
 ];
 
 export default function Page() {

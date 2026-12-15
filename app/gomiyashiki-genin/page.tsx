@@ -139,6 +139,8 @@ const related = [
   { href: "/cost/price/", label: "片付け・不用品回収の費用相場", desc: "間取り・作業別の費用の考え方" },
   { href: "/area/tokyo/", label: "東京の片付け・ゴミ屋敷業者おすすめ", desc: "東京から依頼できる業者の比較" },
   { href: "/gomiyashiki-jourei/", label: "ゴミ屋敷に関する自治体の条例と支援", desc: "本人・家族が相談するときの流れ" },
+  { href: "/gomiyashiki-jikka/", label: "実家がゴミ屋敷のときの対応", desc: "親への伝え方・相談先・費用の減免" },
+  { href: "/gomiyashiki-okane-nai/", label: "ゴミ屋敷を片付けるお金がないとき", desc: "手数料の減免と公的な支援" },
 ];
 
 const faqLd = {

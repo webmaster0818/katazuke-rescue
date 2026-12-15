@@ -123,6 +123,7 @@ const related = [
   { href: "/sodaigomi-moushikomi-nagare/", label: "粗大ごみ申し込みの流れ", desc: "申し込みから収集日までの手順" },
   { href: "/jikka-katazuke/", label: "実家の片付け", desc: "親の家をまとめて片付ける進め方" },
   { href: "/denshi-piano-shobun/", label: "電子ピアノの処分方法", desc: "6市の粗大ごみ手数料と重さの上限" },
+  { href: "/keyboard-shobun/", label: "キーボードの処分方法", desc: "パソコン用と楽器用で違う区分" },
 ];
 
 const faqLd = {

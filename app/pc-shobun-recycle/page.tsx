@@ -173,6 +173,7 @@ const related: Related[] = [
   { href: "/digital-ihin-seiri/", label: "デジタル遺品の整理", desc: "故人のパソコン・スマホの扱い" },
   { href: "/cable-gadget-haisen-seiri/", label: "ケーブル・ガジェットの整理", desc: "周辺機器や配線の片付け" },
   { href: "/printer-shobun/", label: "プリンターの処分方法", desc: "大きさによる区分とデータの初期化" },
+  { href: "/keyboard-shobun/", label: "キーボードの処分方法", desc: "パソコン用と楽器用で違う区分" },
 ];
 
 export default function Page() {
