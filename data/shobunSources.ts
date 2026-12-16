@@ -59,6 +59,19 @@ export const SRC = {
   nishinomiya: { label: "粗大（大型）ごみ料金表", org: "西宮市", url: "https://www.nishi.or.jp/kurashi/gomi/gominoshushu/seikatsugomi/ryokinhyo.html" },
   recall: { label: "リコール情報サイト", org: "消費者庁", url: "https://www.recall.caa.go.jp/" },
   envKyoka: { label: "廃棄物の処分に「無許可」の回収業者を利用しないでください！", org: "環境省", url: "https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html" },
+  kanazawaJiten: { label: "ごみ分別辞典（令和8年4月）", org: "金沢市", url: "https://www4.city.kanazawa.lg.jp/material/files/group/68/r8bunbetsu.pdf" },
+  iseIchiran: { label: "ごみ分別一覧表", org: "伊勢市", url: "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/001/439/r6-18-24.pdf" },
+  chuoFee: { label: "粗大ごみ 品目・手数料一覧", org: "中央区", url: "https://www.city.chuo.lg.jp/documents/5389/sodaihinmoku0701.pdf" },
+  toyonakaJiten: { label: "ごみと再生資源の分け方・出し方（50音順）", org: "豊中市", url: "https://www.city.toyonaka.osaka.jp/kurashi/gomi_risaikuru_bika/bunbetsu_dashikata/bunbetsusasshi.files/R6_syllabary_order.pdf" },
+  hiroshimaA: { label: "家庭ごみ分別50音事典（あ行）", org: "広島市", url: "https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026094/1008419.html" },
+  hiroshimaSa: { label: "家庭ごみ分別50音事典（さ行）", org: "広島市", url: "https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026094/1008421.html" },
+  kobeWa: { label: "品目 わ行", org: "神戸市", url: "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/hayamihyo/c03_wa.html" },
+  saitamaFron: { label: "フロンガス（代替フロンを含む）入りの家庭用機器の捨て方", org: "さいたま市", url: "https://www.city.saitama.lg.jp/001/006/010/002/p081660.html" },
+  rkcTarget: { label: "対象廃棄物（家電4品目）一覧", org: "家電製品協会 家電リサイクル券センター", url: "https://www.rkc.aeha.or.jp/recycleticket/target_items.html" },
+  rkcPrice: { label: "再商品化等料金一覧（家電リサイクル料金）", org: "家電製品協会 家電リサイクル券センター", url: "https://www.rkc.aeha.or.jp/recycle_price_compact.html" },
+  jatmaTire: { label: "廃タイヤの取扱い", org: "日本自動車タイヤ協会（JATMA）", url: "https://www.jatma.or.jp/environment_recycle/aboutscraptyres.php" },
+  kokusenWater: { label: "ウォーターサーバーの勧誘トラブルにご注意！", org: "国民生活センター", url: "https://www.kokusen.go.jp/news/data/n-20241106_1.html" },
+  kokusenWaterMail: { label: "見守り新鮮情報 第468号（ウォーターサーバーの契約）", org: "国民生活センター", url: "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen468.html" },
 } satisfies Record<string, Source>;
 
 // 横浜市ごみ分別辞典の検索結果ページ（検索文字列は Shift_JIS）

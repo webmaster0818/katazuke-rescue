@@ -119,6 +119,7 @@ const related: Related[] = [
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/oil-heater-shobun/", label: "オイルヒーターの処分方法", desc: "出せる自治体とメーカー回収" },
   { href: "/furui-kaden-anzen-shobun/", label: "古い家電の安全確認と処分", desc: "長く使った家電の確認事項" },
+  { href: "/water-server-shobun/", label: "ウォーターサーバーの処分方法", desc: "レンタル品の返却とフロンの確認" },
 ];
 
 export default function Page() {

@@ -168,6 +168,7 @@ const related: Related[] = [
   { href: "/reizouko-sentakuki-shobun-junbi/", label: "冷蔵庫・洗濯機を処分する前の準備", desc: "中身整理・霜取り・水抜き" },
   { href: "/pc-shobun-recycle/", label: "パソコンの処分方法", desc: "メーカー回収の申込先一覧" },
   { href: "/muryou-kaishuu-chuui/", label: "「無料回収」をうたう業者の注意点", desc: "トラブルを避ける確認事項" },
+  { href: "/wine-cellar-shobun/", label: "ワインセラーの処分方法", desc: "8社のリサイクル料金と業務用の扱い" },
 ];
 
 export default function Page() {

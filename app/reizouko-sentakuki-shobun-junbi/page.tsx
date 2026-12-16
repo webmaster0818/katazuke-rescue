@@ -122,6 +122,7 @@ const related = [
   { href: "/hikkoshi-mae-danshari/", label: "引っ越し前の断捨離", desc: "荷物を減らす逆算スケジュール" },
   { href: "/service/fuyohin/", label: "不用品回収業者の選び方と料金比較", desc: "許可の確認と料金の比べ方" },
   { href: "/area/kobe/", label: "神戸の片付け業者比較", desc: "神戸から依頼できる業者の比較" },
+  { href: "/wine-cellar-shobun/", label: "ワインセラーの処分方法", desc: "8社のリサイクル料金と業務用の扱い" },
 ];
 
 const faqLd = {

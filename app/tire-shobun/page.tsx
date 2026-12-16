@@ -95,6 +95,7 @@ const related: Related[] = [
   { href: "/kuruma-shanai-seiri/", label: "車内・カー用品の整理と処分", desc: "車に積んだままの物の片付け" },
   { href: "/monooki-kaitai-mae-seiri/", label: "物置・倉庫の解体前整理", desc: "中身の片付けと処分の段取り" },
   { href: "/jitensha-bike-shobun/", label: "自転車・バイクの処分方法", desc: "防犯登録・廃車手続きの一般論" },
+  { href: "/aluminum-wheel-shobun/", label: "アルミホイールの処分方法", desc: "7市区の扱いとタイヤ付きの手放し方" },
 ];
 
 export default function Page() {

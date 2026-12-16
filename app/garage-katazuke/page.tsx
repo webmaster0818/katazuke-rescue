@@ -126,6 +126,7 @@ const related = [
   { href: "/area/saitama/", label: "埼玉の片付け業者比較", desc: "埼玉から依頼できる業者の比較" },
   { href: "/kuruma-shanai-seiri/", label: "車内・カー用品の整理と処分", desc: "トランクの荷物と使わないカー用品の手放し方" },
   { href: "/shoukaki-shobun/", label: "家庭の消火器の処分方法", desc: "リサイクル窓口とゆうパック回収" },
+  { href: "/aluminum-wheel-shobun/", label: "アルミホイールの処分方法", desc: "7市区の扱いとタイヤ付きの手放し方" },
 ];
 
 const faqLd = {

@@ -126,6 +126,7 @@ const related: Related[] = [
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/suihanki-shobun/", label: "炊飯器の処分方法", desc: "大きさによる区分と内釜の分け方" },
+  { href: "/toaster-shobun/", label: "トースターの処分方法", desc: "14市区の区分と30cmの境目" },
 ];
 
 export default function Page() {

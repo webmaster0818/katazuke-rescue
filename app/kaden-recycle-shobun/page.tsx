@@ -130,6 +130,7 @@ const related = [
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/denshi-range-shobun/", label: "電子レンジの処分方法", desc: "9市区の手数料とオーブンレンジとの違い" },
   { href: "/soujiki-shobun/", label: "掃除機の処分方法", desc: "充電池の外し方と粗大ごみの手数料" },
+  { href: "/wine-cellar-shobun/", label: "ワインセラーの処分方法", desc: "8社のリサイクル料金と業務用の扱い" },
 ];
 
 const faqLd = {

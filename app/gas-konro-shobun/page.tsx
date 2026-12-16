@@ -108,6 +108,7 @@ const related: Related[] = [
   { href: "/shoukaki-shobun/", label: "消火器の処分方法", desc: "市で収集しない危険物の出し方" },
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/sodaigomi-ken-konbini/", label: "粗大ごみ処理券はコンビニで買える？", desc: "8市区の取扱店と注意点" },
+  { href: "/shokusenki-shobun/", label: "食洗機の処分方法", desc: "15市区の区分とビルトイン型の扱い" },
 ];
 
 export default function Page() {
