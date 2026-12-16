@@ -134,6 +134,7 @@ const related = [
   { href: "/taikyo-katazuke/", label: "退去前の片付けの段取り", desc: "期限から逆算する処分スケジュール" },
   { href: "/guide/municipal-service/", label: "自治体サービス活用ガイド", desc: "粗大ごみ収集の使い方と注意点" },
   { href: "/service/fuyohin/", label: "不用品回収業者の選び方", desc: "搬出ごと任せられる業者の選び方" },
+  { href: "/beads-cushion-shobun/", label: "ビーズクッションの処分方法", desc: "中身を出さない捨て方と13市区の区分" },
 ];
 
 const faqLd = {

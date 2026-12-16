@@ -122,6 +122,7 @@ const related = [
   { href: "/hon-shorui-seiri/", label: "本・書類の整理", desc: "残すべき重要書類の見分け方" },
   { href: "/bunbetsu-muzukashii-gomi/", label: "分別が難しいごみ", desc: "判断に迷う品目の調べ方" },
   { href: "/furui-kaden-anzen-shobun/", label: "古い家電の安全確認", desc: "買い替えと処分の進め方" },
+  { href: "/dvd-player-shobun/", label: "DVDプレーヤーの処分方法", desc: "12市区の手数料とディスクの区分" },
 ];
 
 const faqLd = {

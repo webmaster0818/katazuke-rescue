@@ -117,6 +117,7 @@ const related: Related[] = [
   { href: "/hondana-shobun/", label: "本棚の処分方法", desc: "8市区の手数料と大きさの測り方" },
   { href: "/color-box-shobun/", label: "カラーボックスの処分方法", desc: "9市区の手数料と3段サイズの試算" },
   { href: "/dining-table-shobun/", label: "ダイニングテーブルの処分方法", desc: "4人用・2人用の手数料の試算" },
+  { href: "/dvd-player-shobun/", label: "DVDプレーヤーの処分方法", desc: "12市区の手数料とディスクの区分" },
 ];
 
 export default function Page() {

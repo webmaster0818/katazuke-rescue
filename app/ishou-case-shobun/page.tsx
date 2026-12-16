@@ -108,6 +108,7 @@ const related: Related[] = [
   { href: "/sodaigomi-ken-konbini/", label: "粗大ごみ処理券はコンビニで買える？", desc: "8市区の取扱店と注意点" },
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可の確認方法", desc: "一般廃棄物の許可の見方" },
+  { href: "/gomibako-shobun/", label: "ゴミ箱の処分方法", desc: "素材別の区分とごみと間違われない出し方" },
 ];
 
 export default function Page() {

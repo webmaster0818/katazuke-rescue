@@ -5,6 +5,7 @@ export const CHECKED = "2026年12月13日";
 export const CHECKED_1214 = "2026年12月14日";
 export const CHECKED_1215 = "2026年12月15日";
 export const CHECKED_1216 = "2026年12月16日";
+export const CHECKED_1217 = "2026年12月17日";
 export const SRC = {
   shinjukuFee: { label: "粗大ごみの処理手数料一覧", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_05_00001.html" },
   shinjukuRule: { label: "粗大ごみの出し方", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00016.html" },
@@ -72,6 +73,7 @@ export const SRC = {
   jatmaTire: { label: "廃タイヤの取扱い", org: "日本自動車タイヤ協会（JATMA）", url: "https://www.jatma.or.jp/environment_recycle/aboutscraptyres.php" },
   kokusenWater: { label: "ウォーターサーバーの勧誘トラブルにご注意！", org: "国民生活センター", url: "https://www.kokusen.go.jp/news/data/n-20241106_1.html" },
   kokusenWaterMail: { label: "見守り新鮮情報 第468号（ウォーターサーバーの契約）", org: "国民生活センター", url: "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen468.html" },
+  kobeBeads: { label: "ビーズクッションをごみで出す時の注意", org: "神戸市", url: "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/bizucushion.html" },
 } satisfies Record<string, Source>;
 
 // 横浜市ごみ分別辞典の検索結果ページ（検索文字列は Shift_JIS）

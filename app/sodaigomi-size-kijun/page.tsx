@@ -142,6 +142,7 @@ const related = [
   { href: "/jichitai-gyousha-tsukaiwake/", label: "自治体回収と業者回収の使い分け", desc: "どちらに依頼すべきかの判断基準" },
   { href: "/tatami-shobun/", label: "畳の処分方法", desc: "6市区の手数料と軽量畳・半畳の扱い" },
   { href: "/kagami-shobun/", label: "鏡・姿見の処分方法", desc: "約30cm・50cmの境目と包み方" },
+  { href: "/gomibako-shobun/", label: "ゴミ箱の処分方法", desc: "素材別の区分とごみと間違われない出し方" },
 ];
 
 const faqLd = {

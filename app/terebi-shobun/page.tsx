@@ -118,6 +118,7 @@ const related: Related[] = [
   { href: "/recycle-shop-kaitori-heiyou/", label: "リサイクルショップ買取との併用", desc: "まだ使える物の手放し方" },
   { href: "/muryou-kaishuu-chuui/", label: "「無料回収」をうたう業者の注意点", desc: "トラブルを避ける確認事項" },
   { href: "/tv-dai-shobun/", label: "テレビ台の処分方法", desc: "幅別の手数料とテレビ本体との分け方" },
+  { href: "/dvd-player-shobun/", label: "DVDプレーヤーの処分方法", desc: "12市区の手数料とディスクの区分" },
 ];
 
 export default function Page() {

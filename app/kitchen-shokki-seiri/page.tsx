@@ -124,6 +124,7 @@ const related = [
   { href: "/shuno-goods-tebanashi/", label: "収納用品の買いすぎへの対処", desc: "収納を増やす前に考えたいこと" },
   { href: "/dousei-kekkon-kazai-seiri/", label: "同棲・結婚で家財が重複したときの整理", desc: "重なった家具・家電の残し方" },
   { href: "/shokusenki-shobun/", label: "食洗機の処分方法", desc: "15市区の区分とビルトイン型の扱い" },
+  { href: "/gomibako-shobun/", label: "ゴミ箱の処分方法", desc: "素材別の区分とごみと間違われない出し方" },
 ];
 
 const faqLd = {

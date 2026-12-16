@@ -120,6 +120,7 @@ const related: Related[] = [
   { href: "/hondana-shobun/", label: "本棚の処分方法", desc: "8市区の手数料と大きさの測り方" },
   { href: "/shokkidana-shobun/", label: "食器棚の処分方法", desc: "8市区の手数料と大きさの測り方" },
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分", desc: "運べない家具の搬出と選択肢" },
+  { href: "/steel-rack-shobun/", label: "スチールラックの処分方法", desc: "11市区の区分と小型・中型の手数料試算" },
 ];
 
 export default function Page() {

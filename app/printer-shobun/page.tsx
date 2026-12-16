@@ -129,6 +129,7 @@ const related: Related[] = [
   { href: "/cable-gadget-haisen-seiri/", label: "ケーブル・古いガジェットの整理", desc: "配線まわりの片付け" },
   { href: "/denshi-range-shobun/", label: "電子レンジの処分方法", desc: "9市区の手数料とオーブンレンジとの違い" },
   { href: "/office-shibutsu-seiri/", label: "退職・転勤時のオフィス私物整理", desc: "期限までに持ち帰る段取り" },
+  { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池の扱い" },
 ];
 
 export default function Page() {

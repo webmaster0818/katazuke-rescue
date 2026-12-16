@@ -139,6 +139,7 @@ const related = [
   { href: "/ceiling-light-shobun/", label: "シーリングライトの処分方法", desc: "8市区の照明器具の手数料と蛍光管の外し方" },
   { href: "/dryer-shobun/", label: "ドライヤーの処分方法", desc: "7市の区分と回収ボックスに入る大きさ" },
   { href: "/mishin-shobun/", label: "ミシンの処分方法", desc: "卓上型・足踏み式の手数料と椅子の扱い" },
+  { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池の扱い" },
 ];
 
 const faqLd = {

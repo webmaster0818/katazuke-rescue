@@ -124,6 +124,7 @@ const related = [
   { href: "/minimalist-hajimekata/", label: "ミニマリストの始め方", desc: "物を増やさない暮らしの入り口" },
   { href: "/ishou-case-shobun/", label: "衣装ケースの処分方法", desc: "8市区の粗大ごみ手数料と出せる大きさ" },
   { href: "/color-box-shobun/", label: "カラーボックスの処分方法", desc: "9市区の手数料と3段サイズの試算" },
+  { href: "/steel-rack-shobun/", label: "スチールラックの処分方法", desc: "11市区の区分と小型・中型の手数料試算" },
 ];
 
 const faqLd = {

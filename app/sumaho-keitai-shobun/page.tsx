@@ -99,6 +99,7 @@ const related: Related[] = [
   { href: "/lithium-battery-shobun/", label: "リチウムイオン電池の処分方法", desc: "発火を防ぐ出し方と回収先" },
   { href: "/cable-gadget-haisen-seiri/", label: "ケーブル・ガジェットの整理", desc: "充電器や配線の片付け" },
   { href: "/digital-ihin-seiri/", label: "デジタル遺品の整理", desc: "故人の端末とデータの扱い" },
+  { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池の扱い" },
 ];
 
 export default function Page() {
