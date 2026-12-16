@@ -123,6 +123,7 @@ const related = [
   { href: "/guide/municipal-service/", label: "自治体サービス活用ガイド", desc: "資源回収・粗大ごみの使い方" },
   { href: "/cost/price/", label: "片付け・不用品回収の費用相場", desc: "間取り・作業別の費用の考え方" },
   { href: "/yubinbutsu-chirashi-seiri/", label: "郵便物・チラシ・紙類の山の整理", desc: "未開封の郵便物を崩す手順" },
+  { href: "/shredder-shobun/", label: "シュレッダーの処分方法", desc: "8市区の手数料と細断した紙の分別" },
 ];
 
 const faqLd = {

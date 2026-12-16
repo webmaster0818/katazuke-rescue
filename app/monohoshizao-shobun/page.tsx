@@ -132,6 +132,7 @@ const related: Related[] = [
   { href: "/sodaigomi-size-kijun/", label: "粗大ごみになる大きさの基準", desc: "解体・切断して出す前の確認" },
   { href: "/sodaigomi-ken-konbini/", label: "粗大ごみ処理券はコンビニで買える？", desc: "8市区の取扱店と注意点" },
   { href: "/kasa-shobun/", label: "傘の処分方法", desc: "9市区の区分と袋からはみ出すときの出し方" },
+  { href: "/tsurizao-shobun/", label: "釣竿の処分方法", desc: "14市区の区分と針・糸・リールの出し方" },
 ];
 
 export default function Page() {

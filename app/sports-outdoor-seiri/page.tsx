@@ -123,6 +123,7 @@ const related = [
   { href: "/recycle-shop-kaitori-heiyou/", label: "リサイクルショップ・買取の併用", desc: "売れる物を活かす手放し方" },
   { href: "/jitensha-bike-shobun/", label: "自転車・バイクの処分", desc: "防犯登録と手続きの進め方" },
   { href: "/kuruma-shanai-seiri/", label: "車内・カー用品の整理と処分", desc: "トランクの荷物と使わないカー用品の手放し方" },
+  { href: "/tsurizao-shobun/", label: "釣竿の処分方法", desc: "14市区の区分と針・糸・リールの出し方" },
 ];
 
 const faqLd = {

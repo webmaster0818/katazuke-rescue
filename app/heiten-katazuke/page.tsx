@@ -124,6 +124,7 @@ const related = [
   { href: "/area/fukuoka/", label: "福岡の片付け業者比較", desc: "福岡で依頼できる業者の比較" },
   { href: "/locker-shobun/", label: "ロッカーの処分方法", desc: "9市区の区分と事業所の物の扱い" },
   { href: "/water-server-shobun/", label: "ウォーターサーバーの処分方法", desc: "レンタル品の返却とフロンの確認" },
+  { href: "/shredder-shobun/", label: "シュレッダーの処分方法", desc: "8市区の手数料と細断した紙の分別" },
 ];
 
 const faqLd = {

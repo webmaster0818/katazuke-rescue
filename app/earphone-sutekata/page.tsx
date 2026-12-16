@@ -104,6 +104,7 @@ const related: Related[] = [
   { href: "/printer-shobun/", label: "プリンターの処分方法", desc: "大きさで変わる区分と手数料" },
   { href: "/bunbetsu-muzukashii-gomi/", label: "分別が難しいごみ", desc: "スプレー缶・電池などの考え方" },
   { href: "/dryer-shobun/", label: "ドライヤーの処分方法", desc: "7市の区分と回収ボックスに入る大きさ" },
+  { href: "/speaker-shobun/", label: "スピーカーの処分方法", desc: "12市区の区分と2台1組の数え方" },
 ];
 
 export default function Page() {

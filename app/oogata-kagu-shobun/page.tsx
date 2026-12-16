@@ -128,6 +128,7 @@ const related = [
   { href: "/shokkidana-shobun/", label: "食器棚の処分方法", desc: "8市区の手数料と大きさの測り方" },
   { href: "/tatami-shobun/", label: "畳の処分方法", desc: "6市区の手数料と軽量畳・半畳の扱い" },
   { href: "/kagami-shobun/", label: "鏡・姿見の処分方法", desc: "小さい鏡の包み方と姿見の手数料" },
+  { href: "/dendou-bed-shobun/", label: "電動ベッドの処分方法", desc: "8市区の手数料とレンタル品の確認" },
 ];
 
 const faqLd = {

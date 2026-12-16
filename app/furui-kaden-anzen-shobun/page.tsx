@@ -127,6 +127,7 @@ const related = [
   { href: "/kisetsu-kaden-hokan-shobun/", label: "季節家電を保管するか手放すかの判断", desc: "しまう前の見直しと手放し方" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/suigin-keikoutou-shobun/", label: "蛍光灯・水銀体温計の処分", desc: "割らずに出す方法と割れたときの対処" },
+  { href: "/washlet-shobun/", label: "ウォシュレットの処分方法", desc: "10市区の区分と業者が外した場合の扱い" },
 ];
 
 const faqLd = {

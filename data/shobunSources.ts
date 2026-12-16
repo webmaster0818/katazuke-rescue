@@ -74,6 +74,10 @@ export const SRC = {
   kokusenWater: { label: "ウォーターサーバーの勧誘トラブルにご注意！", org: "国民生活センター", url: "https://www.kokusen.go.jp/news/data/n-20241106_1.html" },
   kokusenWaterMail: { label: "見守り新鮮情報 第468号（ウォーターサーバーの契約）", org: "国民生活センター", url: "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen468.html" },
   kobeBeads: { label: "ビーズクッションをごみで出す時の注意", org: "神戸市", url: "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/bizucushion.html" },
+  fukuokaTa: { label: "ごみの分け方（品目）検索 た行", org: "福岡市", url: "https://kateigomi-bunbetsu.city.fukuoka.lg.jp/items/index/page:4/syllabary:%E3%81%9F" },
+  niigataTu: { label: "分別早見表（50音順）つ", org: "新潟市", url: "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/niigata/chart/tu.html" },
+  mhlwFukushi: { label: "福祉用具・住宅改修", org: "厚生労働省", url: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html" },
+  niteBenza: { label: "温水洗浄便座は“電気製品”なんです！（2024年7月25日発表）", org: "製品評価技術基盤機構（NITE）", url: "https://www.nite.go.jp/jiko/chuikanki/press/2024fy/prs240725.html" },
 } satisfies Record<string, Source>;
 
 // 横浜市ごみ分別辞典の検索結果ページ（検索文字列は Shift_JIS）

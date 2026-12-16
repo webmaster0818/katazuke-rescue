@@ -123,6 +123,7 @@ const related = [
   { href: "/shuno-goods-tebanashi/", label: "収納用品の買いすぎへの対処", desc: "収納用品が増えると片付かなくなる理由" },
   { href: "/house-cleaning-chigai/", label: "片付けとハウスクリーニングの違い", desc: "依頼先を分ける考え方" },
   { href: "/nichiyohin-stock-seiri/", label: "日用品ストックの整理", desc: "洗剤・紙製品の上限と置き場所の決め方" },
+  { href: "/washlet-shobun/", label: "ウォシュレットの処分方法", desc: "10市区の区分と業者が外した場合の扱い" },
 ];
 
 const faqLd = {

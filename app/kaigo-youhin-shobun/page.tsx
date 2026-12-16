@@ -124,6 +124,7 @@ const related = [
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分", desc: "運べない物の搬出と選択肢" },
   { href: "/kichouhin-genkin-hakken/", label: "貴重品が出てきたら", desc: "保管・記録・相談先の考え方" },
   { href: "/shisetsu-taikyo-kyoshitsu-seiri/", label: "施設の居室を引き払うときの整理", desc: "退去日から逆算した片付けの段取り" },
+  { href: "/dendou-bed-shobun/", label: "電動ベッドの処分方法", desc: "8市区の手数料とレンタル品の確認" },
 ];
 
 const faqLd = {

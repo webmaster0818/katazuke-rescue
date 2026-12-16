@@ -135,6 +135,7 @@ const related = [
   { href: "/guide/municipal-service/", label: "自治体サービス活用ガイド", desc: "粗大ごみ収集の使い方と注意点" },
   { href: "/service/fuyohin/", label: "不用品回収業者の選び方", desc: "搬出ごと任せられる業者の選び方" },
   { href: "/beads-cushion-shobun/", label: "ビーズクッションの処分方法", desc: "中身を出さない捨て方と13市区の区分" },
+  { href: "/dendou-bed-shobun/", label: "電動ベッドの処分方法", desc: "8市区の手数料とレンタル品の確認" },
 ];
 
 const faqLd = {

@@ -130,6 +130,7 @@ const related: Related[] = [
   { href: "/denshi-range-shobun/", label: "電子レンジの処分方法", desc: "9市区の手数料とオーブンレンジとの違い" },
   { href: "/office-shibutsu-seiri/", label: "退職・転勤時のオフィス私物整理", desc: "期限までに持ち帰る段取り" },
   { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池の扱い" },
+  { href: "/shredder-shobun/", label: "シュレッダーの処分方法", desc: "8市区の手数料と細断した紙の分別" },
 ];
 
 export default function Page() {
