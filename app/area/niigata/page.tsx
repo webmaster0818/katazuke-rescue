@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/niigata/";
-const UPDATED = "2026年8月13日";
-const UPDATED_ISO = "2026-08-13";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: "新潟のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（新潟対応）" },
+      { k: "対応エリア", v: "全国47都道府県（新潟市の掲載業者24件）", note: "出典: https://m-ihinseiri.jp/partners/pref-15/city-group-1510/（2026年12月16日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（新潟市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/niigata/1/（2026年12月16日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -189,8 +189,8 @@ const companies: AreaCompany[] = [
 
 // 比較表（新潟から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "新潟市の掲載業者24件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "新潟市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
   { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
@@ -539,6 +539,21 @@ export default function AreaNiigataPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         新潟市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/niigata/sodaigomi/" className="text-primary underline underline-offset-2">新潟市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-16 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">新潟市で家電4品目・パソコンを処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、市でごみとして処理できません。買い替える店と以前に購入した店には引き取り義務があるため、その販売店に引き取りを依頼します（リサイクル料金のほか、収集運搬料金がかかる場合があります）。</li>
+          <li>自分で持ち込む場合は、メーカー名とテレビの画面サイズ、冷蔵庫・冷凍庫の内容積を確認し、郵便局でリサイクル料金を支払って家電リサイクル券を入手します（振込手数料が別途かかります）。</li>
+          <li>市内の引き取り場所は、日本通運株式会社新潟支店万代デポ（中央区万代3丁目5-26・025-244-9121）と株式会社豊和商事新潟支店（中央区美咲町2丁目2-63・025-284-0131）の2か所です。営業日は不定休のため、事前に問い合わせます。</li>
+          <li>持ち込めない場合は、市が公開している収集運搬業者一覧表の業者に依頼します。収集運搬料金は搬出状況によって異なります。</li>
+          <li>家庭用パソコンの本体とディスプレイも、市では収集・処理していません。プリンターやスキャナー、単品のマウス・キーボードは市の収集対象で、指定袋に入れば「燃やさないごみ」、入らなければ「粗大ごみ」に出します。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/syusyunasi/kaden.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">新潟市「テレビ・冷蔵庫等の家電リサイクル法対象品目」</a>、<a href="https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/syusyunasi/none.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">新潟市「市で収集処理しないごみ」</a>（いずれも2026年12月16日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/hamamatsu/";
-const UPDATED = "2026年9月8日";
-const UPDATED_ISO = "2026-09-08";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: "浜松のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（浜松対応）" },
+      { k: "対応エリア", v: "全国47都道府県（浜松市の掲載業者49件）", note: "出典: https://m-ihinseiri.jp/partners/pref-22/city-group-2213/（2026年12月16日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（浜松市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/shizuoka/2/（2026年12月16日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -189,8 +189,8 @@ const companies: AreaCompany[] = [
 
 // 比較表（浜松から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "浜松市の掲載業者49件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "浜松市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
   { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
@@ -543,6 +543,20 @@ export default function AreaHamamatsuPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         浜松市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/hamamatsu/sodaigomi/" className="text-primary underline underline-offset-2">浜松市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-16 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">浜松市で木製家具・家電4品目を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>家庭で不要になった机・たんす・いすなどの木製家具は、市が無料で回収しています。持ち込み先は株式会社中野町チップ伊左地工場（浜松市中央区伊左地町3007-1）で、月曜から土曜の9時〜16時（12時〜13時を除く）に受け付けています。2026年12月30日〜2027年1月5日は開催しません。</li>
+          <li>木製家具の持ち込みは予約制です。希望日の前日17時まで（土日祝明けに持ち込む場合は直前の営業日まで）に、オンラインか電話（一般廃棄物対策課 053-453-6192・平日8時30分〜17時15分）で予約します。ガラス、プラスチック、クッションなどは事前に取り外し、コンテナへの積み込みは自分で行います。</li>
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、市では処理できません。買い替える店か過去に購入した店に引き取りを依頼します（リサイクル料金と収集運搬料金がかかります）。</li>
+          <li>販売店に依頼できない場合は、郵便局でリサイクル料金を支払い、日本通運の浜松指定引取場所（浜松市中央区神田町1200・053-442-1665）に自分で運びます。運べない場合は、販売店か一般廃棄物収集運搬許可業者に有料で依頼します。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/recycle/mokuseikagu.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">浜松市「木製家具のリサイクル」</a>、<a href="https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/recycle/kaden_recycle.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">浜松市「家電リサイクル法の対象品目」</a>（いずれも2026年12月16日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

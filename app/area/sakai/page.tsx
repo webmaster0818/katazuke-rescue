@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/sakai/";
-const UPDATED = "2026年11月9日";
-const UPDATED_ISO = "2026-11-09";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 const PUBLISHED_ISO = "2026-09-08";
 
 export const metadata: Metadata = {
@@ -69,7 +69,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（堺対応）" },
+      { k: "対応エリア", v: "全国47都道府県（堺市の掲載業者147件）", note: "出典: https://m-ihinseiri.jp/partners/pref-27/city-group-2714/（2026年12月16日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -96,7 +96,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（堺市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/osaka/2/（2026年12月16日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -190,8 +190,8 @@ const companies: AreaCompany[] = [
 
 // 比較表（堺から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "堺市の掲載業者147件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "堺市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
   { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
@@ -550,6 +550,20 @@ export default function AreaSakaiPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         粗大ごみは申し込み制の収集、引越しや遺品整理などで一時的に多く出るごみは市の臨時ごみ（市の委託業者が有料で収集。家屋内への立入り・搬出作業は行わないため、収集車が横付けできるところまで出します）で出し、業者には室内の片付け・仕分けの作業を頼む、という使い分けになります。堺市の手数料と出し方は<Link href="/area/sakai/sodaigomi/" className="text-primary underline underline-offset-2">堺市の粗大ごみの手数料と出し方</Link>にまとめています。申し込みから収集までの流れは<Link href="/sodaigomi-moushikomi-nagare/" className="text-primary underline underline-offset-2">粗大ごみ申し込みの流れ</Link>、自治体の収集と業者の使い分けは<Link href="/jichitai-gyousha-tsukaiwake/" className="text-primary underline underline-offset-2">自治体と業者の使い分け</Link>、ごみ出しのルールに迷ったときの相談先は<Link href="/gomidashi-rule-soudan/" className="text-primary underline underline-offset-2">ごみ出しルールの相談先</Link>で解説しています。費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で確認できます。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-16 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">堺市で家電4品目・バイク・パソコンを処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>テレビ、エアコン、冷蔵庫・冷凍庫、洗濯機、衣類乾燥機は、粗大ごみとして収集できず、清掃工場への持ち込みもできません。原則として、買った店か買い替える店に引き取りを依頼します（リサイクル料金と収集・運搬料金などがかかります）。</li>
+          <li>買った店が分からない場合は、市内の家電量販店への事前の相談（引き取り義務がないため対応できない場合があります）のほか、大阪府電機商業組合堺支部（072-264-3710）にも引き取りを依頼できます。</li>
+          <li>自分で運ぶ場合は、郵便局で家電リサイクル券を購入してリサイクル料金を支払い、指定引取場所の株式会社ロジックナンカイ（堺市南区高尾1丁359-1）に持ち込みます。指定引取場所ではリサイクル券を取り扱っていません。</li>
+          <li>バイクと消火器は、販売店・メーカーか、二輪車リサイクルコールセンター（050-3000-0727）、消火器リサイクル推進センター（03-5829-6773）に相談します。パソコンはリネットジャパンの宅配便回収か各メーカーの回収を利用します（ノートパソコンは小型家電回収ボックスも利用できます）。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.sakai.lg.jp/kurashi/gomi/gomi_recy/bunbetsu/shushu_shori/seido/kadennrisaikuru.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">堺市「家電リサイクル法」</a>、<a href="https://www.city.sakai.lg.jp/kurashi/gomi/gomi_recy/bunbetsu/shushu_shori/index.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">堺市「市で収集・処理できない物」</a>（いずれも2026年12月16日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

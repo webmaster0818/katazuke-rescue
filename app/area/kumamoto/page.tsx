@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/kumamoto/";
-const UPDATED = "2026年8月13日";
-const UPDATED_ISO = "2026-08-13";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: "熊本のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（熊本対応）" },
+      { k: "対応エリア", v: "全国47都道府県（熊本市の掲載業者29件）", note: "出典: https://m-ihinseiri.jp/partners/pref-43/city-group-4310/（2026年12月16日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（熊本市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/kumamoto/1/（2026年12月16日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -189,8 +189,8 @@ const companies: AreaCompany[] = [
 
 // 比較表（熊本から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "熊本市の掲載業者29件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "熊本市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
   { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
@@ -539,6 +539,20 @@ export default function AreaKumamotoPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         熊本市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/kumamoto/sodaigomi/" className="text-primary underline underline-offset-2">熊本市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-16 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">熊本市で家電4品目・市が受け入れない物を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機、エアコンは、ごみステーションに出せず、大型ごみとしても収集されません。買い替えの場合は新しく購入する店に、買い替えでない場合は購入した店に引き取りを申し込みます。</li>
+          <li>購入した店がない場合は、廃家電回収所の家電品処理センター（096-389-7711）、株式会社熊本市リサイクル事業センター（096-357-0070）、熊本市一般廃棄物処理業協同組合（096-285-8882）に回収を相談します。</li>
+          <li>自分で運ぶ場合の指定引き取り場所は、熊本新明産業株式会社（熊本市南区南高江3-3-53・096-357-1773）と九州産交運輸株式会社（上益城郡益城町平田2526・096-388-2731）です。事前に料金の支払い方法などを電話で確認します。持ち込みでは収集運搬料金はかかりませんが、リサイクル料金は必要です。</li>
+          <li>家庭用パソコン、オートバイ、消火器、タイヤ、バッテリー、ピアノ、大型温水器、農機具なども、ごみステーションに出せず、市の施設でも受け入れていません。製造業者のリサイクル制度、取扱店、販売業者などに相談します。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.kumamoto.jp/kiji003553/index.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">熊本市「テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機、エアコンの処分について」</a>、<a href="https://www.city.kumamoto.jp/kiji003739/index.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">熊本市「家庭ごみの分け方・出し方（植木地区を除く）」</a>（いずれも2026年12月16日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
