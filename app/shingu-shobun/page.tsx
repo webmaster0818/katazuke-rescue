@@ -123,6 +123,7 @@ const related = [
   { href: "/bunbetsu-muzukashii-gomi/", label: "分別が難しいごみ", desc: "区分に迷う品目の調べ方" },
   { href: "/sodaigomi-moushikomi-nagare/", label: "粗大ごみ申し込みの流れ", desc: "受付から収集当日までの手順" },
   { href: "/beads-cushion-shobun/", label: "ビーズクッションの処分方法", desc: "中身を出さない捨て方と13市区の区分" },
+  { href: "/zabuton-shobun/", label: "座布団の処分方法", desc: "14市区の区分と5枚まで1点の数え方" },
 ];
 
 const faqLd = {

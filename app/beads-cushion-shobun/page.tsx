@@ -225,6 +225,7 @@ const related: Related[] = [
   { href: "/isu-shobun/", label: "椅子の処分方法", desc: "座椅子を含む手数料の比較" },
   { href: "/nuigurumi-ningyou-shobun/", label: "ぬいぐるみ・人形の処分方法", desc: "布製品の手放し方" },
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分方法", desc: "ソファなどの搬出と選択肢" },
+  { href: "/zabuton-shobun/", label: "座布団の処分方法", desc: "14市区の区分と5枚まで1点の数え方" },
 ];
 
 export default function Page() {

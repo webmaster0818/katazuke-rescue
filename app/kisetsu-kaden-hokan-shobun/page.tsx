@@ -126,6 +126,7 @@ const related = [
   { href: "/oil-heater-shobun/", label: "オイルヒーターの処分方法", desc: "出せる自治体・出せない自治体とメーカーの引き取り" },
   { href: "/kotatsu-shobun/", label: "こたつの処分方法", desc: "8市区の手数料と天板・こたつ布団の数え方" },
   { href: "/kashitsuki-shobun/", label: "加湿器の処分方法", desc: "12市区の区分とフィルターの捨て方" },
+  { href: "/joshitsuki-shobun/", label: "除湿機の処分方法", desc: "13市区の手数料とフロン入りの扱い" },
 ];
 
 const faqLd = {

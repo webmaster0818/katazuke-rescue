@@ -233,6 +233,7 @@ const related: Related[] = [
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分方法", desc: "運べない家具の搬出と依頼先" },
   { href: "/massage-chair-kenkoukigu-shobun/", label: "マッサージチェア・健康器具の処分", desc: "重い電動製品の出し方" },
   { href: "/kaigo-juukankyou-seiri/", label: "介護に備える部屋の片付け", desc: "動線とベッドを置く場所の確保" },
+  { href: "/sofa-bed-shobun/", label: "ソファーベッドの処分方法", desc: "8市区の手数料とソファーとの料金差" },
 ];
 
 export default function Page() {

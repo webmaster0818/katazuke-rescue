@@ -129,6 +129,7 @@ const related = [
   { href: "/tatami-shobun/", label: "畳の処分方法", desc: "6市区の手数料と軽量畳・半畳の扱い" },
   { href: "/kagami-shobun/", label: "鏡・姿見の処分方法", desc: "小さい鏡の包み方と姿見の手数料" },
   { href: "/dendou-bed-shobun/", label: "電動ベッドの処分方法", desc: "8市区の手数料とレンタル品の確認" },
+  { href: "/sofa-bed-shobun/", label: "ソファーベッドの処分方法", desc: "8市区の手数料とソファーとの料金差" },
 ];
 
 const faqLd = {

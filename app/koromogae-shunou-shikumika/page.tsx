@@ -124,6 +124,7 @@ const related = [
   { href: "/area/osaka/", label: "大阪の片付け業者比較", desc: "大阪から依頼できる業者の比較" },
   { href: "/kisetsu-kaden-hokan-shobun/", label: "季節家電を保管するか手放すかの判断", desc: "しまう前の見直しと手放し方" },
   { href: "/sentakumono-yama-katazuke/", label: "洗濯物・衣類の山の片付け", desc: "山ができる仕組みと崩す手順" },
+  { href: "/hanger-rack-shobun/", label: "ハンガーラックの処分方法", desc: "11市区の区分と1列・2列の手数料試算" },
 ];
 
 const faqLd = {

@@ -102,6 +102,7 @@ const related: Related[] = [
   { href: "/sodaigomi-size-kijun/", label: "粗大ごみになる大きさの基準", desc: "自治体ごとの違いと解体前の確認" },
   { href: "/kasa-shobun/", label: "傘の処分方法", desc: "9市区の区分と袋からはみ出すときの出し方" },
   { href: "/monohoshizao-shobun/", label: "物干し竿の処分方法", desc: "9市区の手数料と長さの制限" },
+  { href: "/hanger-rack-shobun/", label: "ハンガーラックの処分方法", desc: "11市区の区分と1列・2列の手数料試算" },
 ];
 
 export default function Page() {

@@ -216,6 +216,7 @@ const related = [
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分方法", desc: "運べない家具の搬出と選択肢" },
   { href: "/futon-mattress-shobun/", label: "布団・マットレスの処分方法", desc: "処理が難しい寝具類の手放し方" },
   { href: "/jichitai-gyousha-tsukaiwake/", label: "自治体回収と業者回収の使い分け", desc: "どちらに依頼すべきかの判断基準" },
+  { href: "/sofa-bed-shobun/", label: "ソファーベッドの処分方法", desc: "8市区の手数料とソファーとの料金差" },
 ];
 
 const faqLd = {

@@ -158,6 +158,7 @@ const related = [
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/mansion-hanshutsu-dandori/", label: "マンションの不用品搬出の段取り", desc: "共用部の養生と管理規約の確認" },
   { href: "/muryou-kaishuu-chuui/", label: "「無料回収」をうたう業者の注意点", desc: "トラブルを避ける確認事項" },
+  { href: "/taijuukei-shobun/", label: "体重計の処分方法", desc: "12市区の区分と30cmの境目・電池の外し方" },
 ];
 
 const faqLd = {
