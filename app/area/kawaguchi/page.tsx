@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/kawaguchi/";
-const UPDATED = "2026年11月1日";
-const UPDATED_ISO = "2026-11-01";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: "川口のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（川口対応）" },
+      { k: "対応エリア", v: "全国47都道府県（川口市の掲載業者199件）", note: "出典: https://m-ihinseiri.jp/partners/pref-11/city-11203/（2026年12月17日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（川口市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/saitama/4/（2026年12月17日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -189,8 +189,8 @@ const companies: AreaCompany[] = [
 
 // 比較表（川口から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "川口市の掲載業者199件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "川口市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
   { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
@@ -544,6 +544,20 @@ export default function AreaKawaguchiPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         川口市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/kawaguchi/sodaigomi/" className="text-primary underline underline-offset-2">川口市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-17 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">川口市で家電4品目・パソコンを処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>テレビ、エアコン、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、市では収集せず、施設での受け入れも行っていません。購入した店か、買い替えをする店に引き取りを依頼します。</li>
+          <li>店に依頼できず自分で運べる場合は、郵便局でリサイクル料金を支払ってから指定引取場所に持ち込みます。市内の指定引取場所は、センコー株式会社 川口指定引取場所（江戸袋2-3-41・048-283-4611）です。運べない場合は、市の一般廃棄物収集運搬業許可業者、リネットジャパンリサイクル、近くの家電販売店のいずれかに相談します。</li>
+          <li>パソコンも市の収集と受け入れの対象外です。市の連携事業者であるリネットジャパンリサイクル株式会社の宅配回収は、パソコン本体を含む回収1回につき1箱（3辺合計140cm・20kg以内）が無料です。</li>
+          <li>消火器、耐火金庫、ピアノ、タイヤ、バッテリー、オートバイなども、市では収集せず、処理施設でも受け入れていません。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/1952.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">川口市「家電のリサイクルについて」</a>、<a href="https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/4940.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">川口市「パソコンのリサイクル」</a>、<a href="https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/1946.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">川口市「家庭ごみの分け方・出し方」</a>（いずれも2026年12月17日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

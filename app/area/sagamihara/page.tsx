@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/sagamihara/";
-const UPDATED = "2026年11月1日";
-const UPDATED_ISO = "2026-11-01";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: "相模原のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -68,7 +68,7 @@ const companies: AreaCompany[] = [
     table: [
       { k: "料金目安", v: "3万円〜60万円", note: "公式の間取り別の費用相場（1R・1K 3万〜8万円、4LDK以上 22万〜60万円）。出典: https://m-ihinseiri.jp/article-1/ihinseiri/cost/（2026年10月25日確認）" },
       { k: "見積もり", v: "相談・見積もり無料", note: "最大3社の一括見積もりに対応" },
-      { k: "対応エリア", v: "全国47都道府県（相模原対応）" },
+      { k: "対応エリア", v: "全国47都道府県（相模原市の掲載業者199件）", note: "出典: https://m-ihinseiri.jp/partners/pref-14/city-group-1415/（2026年12月17日確認）" },
       { k: "運営会社", v: "株式会社LIFULL senior（LIFULLグループ）" },
       { k: "特徴", v: "遺品整理士認定協会と提携・審査済み業者のみ掲載" },
     ],
@@ -95,7 +95,7 @@ const companies: AreaCompany[] = [
     ],
     table: [
       { k: "料金", v: "業者・サービスごとに料金表示", note: "予約前に料金を確認できます" },
-      { k: "対応エリア", v: "日本全国（地域の登録業者を検索して依頼）" },
+      { k: "対応エリア", v: "日本全国（相模原市の不用品回収の事業者一覧ページあり）", note: "出典: https://curama.jp/disposal/kanagawa/3/（2026年12月17日確認）" },
       { k: "運営会社", v: "みんなのマーケット株式会社（東京都港区）" },
       { k: "特徴", v: "口コミ投稿制・損害賠償補償制度あり" },
     ],
@@ -189,8 +189,8 @@ const companies: AreaCompany[] = [
 
 // 比較表（相模原から利用できるサービス・料金は各社公式の記載。2026-10-25確認）
 const compareRows = [
-  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "全国", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
-  { slug: "kurashi-market", name: "くらしのマーケット", area: "全国", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
+  { slug: "minna-ihinseiri", name: "みんなの遺品整理", area: "相模原市の掲載業者199件", price: "3万円〜60万円（公式の間取り別相場）", point: "審査済み業者を最大3社比較・遺品整理に強い" },
+  { slug: "kurashi-market", name: "くらしのマーケット", area: "相模原市の事業者一覧ページあり", price: "業者により異なる", point: "口コミと料金を見て地域の業者を選べる" },
   { slug: "mitsumoa", name: "ミツモア", area: "全国", price: "業者により異なる", point: "最大5社の一括見積もり比較" },
   { slug: "seikatsu110", name: "生活110番", area: "全国", price: "業者により異なる", point: "提携専門業者を無料紹介・手配" },
   { slug: "sumai-hotline", name: "すまいのホットライン", area: "掲載業者ごとに異なる", price: "業者により異なる", point: "住まい関連サービスの比較・予約" },
@@ -544,6 +544,20 @@ export default function AreaSagamiharaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         相模原市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/sagamihara/sodaigomi/" className="text-primary underline underline-offset-2">相模原市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-17 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">相模原市で家電4品目を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、買い替える店か過去に購入した店に引き取りを依頼します。店に依頼できない場合は、市の粗大ごみの戸別収集でも出せます。収集運搬手数料は1品3,200円で、別にリサイクル料金がかかります。</li>
+          <li>戸別収集は粗大ごみ受付事務所（042-774-9933・月曜〜金曜の8時〜18時。祝日等と12月29日〜1月3日を除く）に申し込みます。建物内に入っての収集作業は行っていません。</li>
+          <li>市と連携協定を結ぶリネットジャパンリサイクル株式会社とSGムービング株式会社の自宅回収は、家の中の設置場所からの搬出にも対応しています。電話での申し込みは0570-056-006（10時〜17時・年末年始を除く）です。</li>
+          <li>自分で運ぶ場合、粗大ごみ受入施設か津久井クリーンセンターへの持ち込みは運搬手数料が1品2,000円です。製造業者等の指定引取場所に直接持ち込む場合は、この運搬手数料がかかりません。市内では西濃運輸株式会社 相模原支店（中央区田名）が指定引取場所です。いずれもリサイクル料金は必要です。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/recycle/1026493/katei/1008326.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">相模原市「家電リサイクル（エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機）」</a>、<a href="https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/recycle/1026493/katei/1024086.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">相模原市「家電リサイクル法対象品は製造業者等が指定する指定引取場所に直接持ち込むことができます」</a>（いずれも2026年12月17日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
