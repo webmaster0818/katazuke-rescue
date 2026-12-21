@@ -267,6 +267,7 @@ const related: Related[] = [
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池" },
   { href: "/speaker-shobun/", label: "スピーカーの処分方法", desc: "12市区の区分と2台1組の数え方" },
+  { href: "/compo-shobun/", label: "コンポの処分方法", desc: "ミニコンポ・ステレオセットの区分" },
 ];
 
 export default function Page() {

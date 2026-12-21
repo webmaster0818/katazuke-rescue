@@ -142,6 +142,7 @@ const related: Related[] = [
   { href: "/shokusenki-shobun/", label: "食洗機の処分方法", desc: "卓上型とビルトイン型の違い" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
+  { href: "/hotplate-shobun/", label: "ホットプレートの処分方法", desc: "6市区の区分と神戸市の5kgの境目" },
 ];
 
 export default function Page() {

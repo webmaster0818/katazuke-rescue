@@ -107,6 +107,7 @@ const related: Related[] = [
   { href: "/hondana-shobun/", label: "本棚の処分方法", desc: "8市区の手数料と大きさの測り方" },
   { href: "/dining-table-shobun/", label: "ダイニングテーブルの処分方法", desc: "4人用・2人用の手数料の試算" },
   { href: "/beads-cushion-shobun/", label: "ビーズクッションの処分方法", desc: "中身を出さない捨て方と13市区の区分" },
+  { href: "/dresser-shobun/", label: "ドレッサー（鏡台）の処分方法", desc: "高さで変わる手数料と椅子の別受付" },
 ];
 
 export default function Page() {

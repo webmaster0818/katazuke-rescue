@@ -124,6 +124,7 @@ const related = [
   { href: "/sodaigomi-moushikomi-nagare/", label: "粗大ごみ申し込みの流れ", desc: "受付から収集当日までの手順" },
   { href: "/beads-cushion-shobun/", label: "ビーズクッションの処分方法", desc: "中身を出さない捨て方と13市区の区分" },
   { href: "/zabuton-shobun/", label: "座布団の処分方法", desc: "14市区の区分と5枚まで1点の数え方" },
+  { href: "/sunoko-shobun/", label: "すのこの処分方法", desc: "7市区の区分と1畳分・1枚・一束の数え方" },
 ];
 
 const faqLd = {

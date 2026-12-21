@@ -275,6 +275,7 @@ const related: Related[] = [
   { href: "/kasa-shobun/", label: "傘の処分方法", desc: "9市区の区分と袋からはみ出す場合" },
   { href: "/lithium-battery-shobun/", label: "リチウムイオン電池の処分方法", desc: "充電式電池の回収先" },
   { href: "/garage-katazuke/", label: "ガレージの片付け", desc: "工具・カー用品の分け方" },
+  { href: "/cooler-box-shobun/", label: "クーラーボックスの処分方法", desc: "6市区の区分と発泡スチロール製の扱い" },
 ];
 
 export default function Page() {

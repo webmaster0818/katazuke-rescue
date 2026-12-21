@@ -137,6 +137,7 @@ const related = [
   { href: "/beads-cushion-shobun/", label: "ビーズクッションの処分方法", desc: "中身を出さない捨て方と13市区の区分" },
   { href: "/dendou-bed-shobun/", label: "電動ベッドの処分方法", desc: "8市区の手数料とレンタル品の確認" },
   { href: "/zabuton-shobun/", label: "座布団の処分方法", desc: "14市区の区分と5枚まで1点の数え方" },
+  { href: "/sunoko-shobun/", label: "すのこの処分方法", desc: "1畳分・1枚・一束の数え方と手数料" },
 ];
 
 const faqLd = {

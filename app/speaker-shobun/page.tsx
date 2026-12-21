@@ -241,6 +241,7 @@ const related: Related[] = [
   { href: "/terebi-shobun/", label: "テレビの処分方法", desc: "家電リサイクル法の手続き" },
   { href: "/gakki-shobun-kaitori/", label: "楽器の処分と買取", desc: "使わなくなった楽器の手放し方" },
   { href: "/lithium-battery-shobun/", label: "リチウムイオン電池の処分方法", desc: "充電式電池の回収先" },
+  { href: "/compo-shobun/", label: "コンポの処分方法", desc: "ミニコンポ・ステレオセットの幅で変わる手数料" },
 ];
 
 export default function Page() {

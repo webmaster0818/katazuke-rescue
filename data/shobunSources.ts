@@ -6,6 +6,7 @@ export const CHECKED_1214 = "2026年12月14日";
 export const CHECKED_1215 = "2026年12月15日";
 export const CHECKED_1216 = "2026年12月16日";
 export const CHECKED_1217 = "2026年12月17日";
+export const CHECKED_1222 = "2026年12月22日";
 export const SRC = {
   shinjukuFee: { label: "粗大ごみの処理手数料一覧", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_05_00001.html" },
   shinjukuRule: { label: "粗大ごみの出し方", org: "新宿区", url: "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00016.html" },

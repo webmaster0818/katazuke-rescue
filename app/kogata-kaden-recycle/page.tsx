@@ -141,6 +141,7 @@ const related = [
   { href: "/mishin-shobun/", label: "ミシンの処分方法", desc: "卓上型・足踏み式の手数料と椅子の扱い" },
   { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池の扱い" },
   { href: "/taijuukei-shobun/", label: "体重計の処分方法", desc: "12市区の区分と30cmの境目・電池の外し方" },
+  { href: "/hotplate-shobun/", label: "ホットプレートの処分方法", desc: "6市区の区分と粗大ごみ手数料" },
 ];
 
 const faqLd = {
