@@ -95,6 +95,7 @@ const related: Related[] = [
   { href: "/oogata-kagu-shobun/", label: "大型家具の処分方法", desc: "運べない家具の搬出と処分の選択肢" },
   { href: "/sodaigomi-ken-konbini/", label: "粗大ごみ処理券はコンビニで買える？", desc: "8市区の取扱店と注意点" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可の確認方法", desc: "一般廃棄物の許可の見方" },
+  { href: "/shoji-shobun/", label: "障子の処分方法", desc: "1枚ごとの手数料とふすま・網戸の数え方" },
 ];
 
 export default function Page() {

@@ -80,6 +80,7 @@ export const SRC = {
   mhlwFukushi: { label: "福祉用具・住宅改修", org: "厚生労働省", url: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html" },
   niteBenza: { label: "温水洗浄便座は“電気製品”なんです！（2024年7月25日発表）", org: "製品評価技術基盤機構（NITE）", url: "https://www.nite.go.jp/jiko/chuikanki/press/2024fy/prs240725.html" },
   hiroshimaHa: { label: "家庭ごみ分別50音事典（は行）", org: "広島市", url: "https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026094/1008424.html" },
+  hiroshimaYa: { label: "家庭ごみ分別50音事典（や行・ら行・わ行）", org: "広島市", url: "https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026094/1008426.html" },
 } satisfies Record<string, Source>;
 
 // 横浜市ごみ分別辞典の検索結果ページ（検索文字列は Shift_JIS）

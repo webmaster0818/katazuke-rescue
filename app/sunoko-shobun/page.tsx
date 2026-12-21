@@ -142,6 +142,7 @@ const related: Related[] = [
   { href: "/oshiire-closet-seiri/", label: "押し入れ・クローゼットの整理", desc: "湿気をためない収納の見直し" },
   { href: "/veranda-katazuke/", label: "ベランダの片付け", desc: "置きっぱなしの物の整理" },
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の比較", desc: "主な自治体の例と申し込み方法" },
+  { href: "/shoji-shobun/", label: "障子の処分方法", desc: "1枚ごとの手数料とふすま・網戸の数え方" },
 ];
 
 export default function Page() {

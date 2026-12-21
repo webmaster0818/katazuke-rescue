@@ -107,6 +107,7 @@ const related: Related[] = [
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
   { href: "/sodaigomi-size-kijun/", label: "粗大ごみになる大きさの基準", desc: "自治体ごとの違いと解体前の確認" },
   { href: "/toaster-shobun/", label: "トースターの処分方法", desc: "14市区の区分と30cmの境目" },
+  { href: "/mixer-shobun/", label: "ミキサーの処分方法", desc: "ジューサー・ハンドミキサーの扱い" },
 ];
 
 export default function Page() {

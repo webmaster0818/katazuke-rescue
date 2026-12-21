@@ -142,6 +142,7 @@ const related: Related[] = [
   { href: "/suihanki-shobun/", label: "炊飯器の処分方法", desc: "大きさによる区分と内釜の分け方" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
+  { href: "/coffee-maker-shobun/", label: "コーヒーメーカーの処分方法", desc: "6市区の区分と30cmの境目" },
 ];
 
 export default function Page() {

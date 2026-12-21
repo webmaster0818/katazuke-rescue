@@ -143,6 +143,8 @@ const related: Related[] = [
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
   { href: "/hotplate-shobun/", label: "ホットプレートの処分方法", desc: "6市区の区分と神戸市の5kgの境目" },
+  { href: "/coffee-maker-shobun/", label: "コーヒーメーカーの処分方法", desc: "6市区の区分と30cmの境目" },
+  { href: "/mixer-shobun/", label: "ミキサーの処分方法", desc: "ジューサー・ハンドミキサーの扱い" },
 ];
 
 export default function Page() {

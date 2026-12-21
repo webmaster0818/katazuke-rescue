@@ -268,6 +268,7 @@ const related: Related[] = [
   { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池" },
   { href: "/speaker-shobun/", label: "スピーカーの処分方法", desc: "12市区の区分と2台1組の数え方" },
   { href: "/compo-shobun/", label: "コンポの処分方法", desc: "ミニコンポ・ステレオセットの区分" },
+  { href: "/rajikase-shobun/", label: "ラジカセの処分方法", desc: "5市区の区分と小型家電回収" },
 ];
 
 export default function Page() {

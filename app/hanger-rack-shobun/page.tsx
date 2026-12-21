@@ -247,6 +247,7 @@ const related: Related[] = [
   { href: "/steel-rack-shobun/", label: "スチールラックの処分方法", desc: "11市区の区分と手数料の試算" },
   { href: "/oshiire-closet-seiri/", label: "押し入れ・クローゼットの整理", desc: "掛ける収納と畳む収納の分け方" },
   { href: "/irui-seiri/", label: "衣類の整理", desc: "手放す服の選び方" },
+  { href: "/iron-dai-shobun/", label: "アイロン台の処分方法", desc: "5市区の区分とアイロン本体の出し方" },
 ];
 
 export default function Page() {
