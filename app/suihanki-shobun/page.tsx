@@ -109,6 +109,7 @@ const related: Related[] = [
   { href: "/toaster-shobun/", label: "トースターの処分方法", desc: "14市区の区分と30cmの境目" },
   { href: "/mixer-shobun/", label: "ミキサーの処分方法", desc: "ジューサー・ハンドミキサーの扱い" },
   { href: "/denki-pot-shobun/", label: "電気ポットの処分方法", desc: "8市区の区分とケトル・魔法瓶との違い" },
+  { href: "/home-bakery-shobun/", label: "ホームベーカリーの処分方法", desc: "5kgと30cmの境目・内釜の分け方" },
 ];
 
 export default function Page() {

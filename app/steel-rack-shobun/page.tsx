@@ -240,6 +240,7 @@ const related: Related[] = [
   { href: "/shuno-goods-tebanashi/", label: "収納グッズの手放し方", desc: "買い足す前に中身を減らす手順" },
   { href: "/garage-katazuke/", label: "ガレージの片付け", desc: "工具・カー用品の分け方" },
   { href: "/hanger-rack-shobun/", label: "ハンガーラックの処分方法", desc: "11市区の区分と1列・2列の手数料試算" },
+  { href: "/pc-rack-shobun/", label: "パソコンラックの処分方法", desc: "7市区の手数料と机の品目との違い" },
 ];
 
 export default function Page() {

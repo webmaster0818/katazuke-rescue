@@ -160,6 +160,7 @@ const related: Related[] = [
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
   { href: "/cable-gadget-haisen-seiri/", label: "ケーブル・充電器・古いガジェットの整理", desc: "配線まわりと使わない機器" },
   { href: "/rajikase-shobun/", label: "ラジカセの処分方法", desc: "5市区の区分と小型家電回収" },
+  { href: "/amp-shobun/", label: "アンプの処分方法", desc: "7市区の区分とギターアンプの扱い" },
 ];
 
 export default function Page() {

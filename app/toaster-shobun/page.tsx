@@ -145,6 +145,7 @@ const related: Related[] = [
   { href: "/hotplate-shobun/", label: "ホットプレートの処分方法", desc: "6市区の区分と神戸市の5kgの境目" },
   { href: "/coffee-maker-shobun/", label: "コーヒーメーカーの処分方法", desc: "6市区の区分と30cmの境目" },
   { href: "/mixer-shobun/", label: "ミキサーの処分方法", desc: "ジューサー・ハンドミキサーの扱い" },
+  { href: "/home-bakery-shobun/", label: "ホームベーカリーの処分方法", desc: "5kgと30cmの境目・内釜の分け方" },
 ];
 
 export default function Page() {

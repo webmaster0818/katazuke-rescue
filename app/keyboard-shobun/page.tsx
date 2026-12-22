@@ -114,6 +114,7 @@ const related: Related[] = [
   { href: "/gakki-shobun-kaitori/", label: "楽器の処分と買取", desc: "使わなくなった楽器を手放すルート" },
   { href: "/cable-gadget-haisen-seiri/", label: "ケーブル・ガジェットの整理", desc: "周辺機器や配線の片付け" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスに出せる大きさと品目" },
+  { href: "/denshi-jisho-shobun/", label: "電子辞書の処分方法", desc: "6市の区分と電池・学習データの確認" },
 ];
 
 export default function Page() {

@@ -129,6 +129,7 @@ const related: Related[] = [
   { href: "/color-box-shobun/", label: "カラーボックスの処分方法", desc: "9市区の手数料と3段サイズの試算" },
   { href: "/tv-dai-shobun/", label: "テレビ台の処分方法", desc: "幅別の手数料とテレビ本体との分け方" },
   { href: "/steel-rack-shobun/", label: "スチールラックの処分方法", desc: "11市区の区分と小型・中型の手数料試算" },
+  { href: "/cabinet-shobun/", label: "キャビネットの処分方法", desc: "幅と高さで決まる手数料と書類用の試算" },
 ];
 
 export default function Page() {
