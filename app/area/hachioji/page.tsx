@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/hachioji/";
-const UPDATED = "2026年11月1日";
-const UPDATED_ISO = "2026-11-01";
+const UPDATED = "2026年12月22日";
+const UPDATED_ISO = "2026-12-22";
 
 export const metadata: Metadata = {
   title: "八王子のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -544,6 +544,20 @@ export default function AreaHachiojiPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         八王子市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/hachioji/sodaigomi/" className="text-primary underline underline-offset-2">八王子市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-22 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">八王子市で家電4品目・パソコンを処分するとき、年末年始に持ち込むとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、市では引き取りも処理もしません。購入した店か買い替える店に申し込むか、市の許可業者に自宅からの収集を依頼するか、郵便局でリサイクル料金を振り込んでから指定引取場所に持ち込みます。市内の指定引取場所は、東亜物流株式会社 西東京支店（高倉町34-1）と西濃運輸株式会社 八王子支店（石川町2968-9）です。</li>
+          <li>パソコンは市の収集にも清掃施設への持ち込みにも出せません。市と協定を結ぶリネットジャパンリサイクル株式会社の宅配回収は、パソコンを含む回収1回につき1箱が無料です（ブラウン管モニターは別途手数料）。「PCリサイクルマーク」が付いたパソコンは、メーカーが無料で回収します。</li>
+          <li>洗面台、電気温水器、ピアノ、バイク、バッテリー、農機具、土、建設廃材などは市で処理できません。販売店か専門業者に依頼し、処理先が見つからない場合はごみ相談センター（0570-550-530）に問い合わせます。</li>
+          <li>令和8年度の年末年始に粗大ごみを持ち込めるのは、年内は12月30日まで、年始は1月4日からです（申し込みが必要）。戸吹・館クリーンセンターは12月29日・30日に限り、受け入れを18時まで延長します。16時30分以降に持ち込む場合の申込期限は、インターネットが当日の16時30分、電話が前日（土・日曜日を除く）の17時15分です。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.hachioji.tokyo.jp/kurashi/gomi/kateigomi/dashikata/p002475.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">八王子市「エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機の出し方」</a>、<a href="https://www.city.hachioji.tokyo.jp/kurashi/gomi/kateigomi/dashikata/p002467.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">八王子市「パソコンの出し方」</a>、<a href="https://www.city.hachioji.tokyo.jp/kurashi/gomi/kateigomi/dashikata/p031270.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">八王子市「市で処理できないごみについて」</a>、<a href="https://www.city.hachioji.tokyo.jp/question/010/p034864.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">八王子市「【粗大ごみの申込】家庭から出る粗大ごみを年末年始に持ち込めますか。」</a>（いずれも2026年12月22日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

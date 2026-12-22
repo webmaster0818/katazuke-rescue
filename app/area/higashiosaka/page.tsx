@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/higashiosaka/";
-const UPDATED = "2026年9月9日";
-const UPDATED_ISO = "2026-09-09";
+const UPDATED = "2026年12月22日";
+const UPDATED_ISO = "2026-12-22";
 
 export const metadata: Metadata = {
   title: "東大阪のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -543,6 +543,20 @@ export default function AreaHigashiosakaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         東大阪市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/higashiosaka/sodaigomi/" className="text-primary underline underline-offset-2">東大阪市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-22 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">東大阪市の年末年始の受付と、市で収集しない物（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>大型ごみの電話受付（072-962-5374・9時〜17時）は、令和8年の年末が12月29日（火曜日）まで、年始は1月4日（月曜日）からです。以前に電話で申し込んだことがある方などが使えるインターネット受付は、年末年始も利用できます。</li>
+          <li>家庭ごみなどの収集は12月29日まで通常どおり行われ、12月30日から1月3日までは休みです。大掃除などで臨時に出た多量のごみは収集できないと市は案内しています。</li>
+          <li>テレビ、エアコン、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は市では収集しません。買い替える店か購入した店に引き取りを依頼します。購入した店が不明・閉店の場合は、郵便局でリサイクル料金を払い、近隣の指定引取場所（日本通運の大阪鶴見＝大阪市鶴見区焼野3丁目2番24号、八尾＝八尾市神武町2丁目24番）に持ち込むか、市の許可業者に運搬を依頼します。</li>
+          <li>流し台・洗面台、浴槽、物置、金庫、ピアノ、介護用ベッド、廃タイヤ、バッテリー、農業用機械、土・砂、コンクリートブロックなどは、市で収集・処理できません。購入先、工事請負業者、一般廃棄物の許可業者、専門業者のいずれかに依頼します。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.higashiosaka.lg.jp/0000043268.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">東大阪市「年末年始の家庭ごみ・資源ごみなどの収集」</a>、<a href="https://www.city.higashiosaka.lg.jp/0000000044.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">東大阪市「家電リサイクル法対象品目の処分方法」</a>、<a href="https://www.city.higashiosaka.lg.jp/0000000169.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">東大阪市「市で収集・処理できないごみ」</a>（いずれも2026年12月22日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

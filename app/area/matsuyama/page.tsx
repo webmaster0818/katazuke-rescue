@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/matsuyama/";
-const UPDATED = "2026年8月16日";
-const UPDATED_ISO = "2026-08-16";
+const UPDATED = "2026年12月22日";
+const UPDATED_ISO = "2026-12-22";
 
 export const metadata: Metadata = {
   title: "松山のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -539,6 +539,20 @@ export default function AreaMatsuyamaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         松山市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/matsuyama/sodaigomi/" className="text-primary underline underline-offset-2">松山市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-22 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">松山市で家電4品目・パソコンを処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、ごみ集積場所に出すことも、市のごみ処理施設に持ち込むこともできません。購入した店か買い替える店に引き取りを依頼するか、市の一般廃棄物収集運搬許可業者に相談します。</li>
+          <li>自分で運ぶ場合は、郵便局・ゆうちょ銀行でリサイクル料金を振り込んで家電リサイクル券を入手し、指定引取場所に持ち込みます。市が案内している指定引取場所は、金城産業株式会社（松山市北吉田町349-1・089-972-3303）と四国西濃運輸株式会社 松山支店（東温市上村甲980・089-990-1313）の2か所で、事前の連絡は不要です。</li>
+          <li>デスクトップパソコン本体、ノートパソコン、液晶ディスプレイは粗大ごみとして出せます。松山・北条地域では、戸別収集に申し込むか南クリーンセンターに持ち込みます。ブラウン管ディスプレイは粗大ごみに出せないため、メーカーかパソコン3R推進協会に回収を依頼します。</li>
+          <li>南クリーンセンターの受付は月曜〜土曜の8時30分〜17時で、12月31日の午後から1月3日までは休みです。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.matsuyama.ehime.jp/kurashi/gomi/dashikata/recycle_kaden.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">松山市「家電4品目の処理方法」</a>、<a href="https://www.city.matsuyama.ehime.jp/kurashi/gomi/dashikata/pc_sodai.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">松山市「家庭で使用したパソコンの処理方法」</a>、<a href="https://www.city.matsuyama.ehime.jp/shisetsu/kankyo/CleanCenter/minami_cc.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">松山市「松山市南クリーンセンター」</a>（いずれも2026年12月22日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/kagoshima/";
-const UPDATED = "2026年8月16日";
-const UPDATED_ISO = "2026-08-16";
+const UPDATED = "2026年12月22日";
+const UPDATED_ISO = "2026-12-22";
 
 export const metadata: Metadata = {
   title: "鹿児島のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -539,6 +539,21 @@ export default function AreaKagoshimaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         鹿児島市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/kagoshima/sodaigomi/" className="text-primary underline underline-offset-2">鹿児島市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-22 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">鹿児島市で多量のごみ・家電4品目を処分するとき（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>引っ越しごみや一時的に多く出たごみは、ごみステーションに出せません。1回に出す量が3袋を超える場合は、複数回に分けて出すか、清掃工場に自分で持ち込むか、市の収集運搬許可業者などに依頼します。</li>
+          <li>家庭ごみの持ち込みは100kg以下なら無料で、100kgを超えた分は10kgにつき70円です。この手数料は令和9年（2027年）4月1日から10kgにつき140円に改定されます。100kg以下は改定後も無料です。</li>
+          <li>持ち込みができるのは日曜日を除く毎日の午前8時30分〜12時と午後1時〜5時で、12月31日〜1月3日は休みです。</li>
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、市では収集も処分もしません。買い替える店か購入した店に引き取りを依頼し、店への依頼が難しい場合は家電リサイクル協力店か収集運搬許可業者に依頼します。自分で運ぶ場合の指定引取場所は、株式会社荒川（南栄4丁目15-2・099-263-5568）と九州産交運輸株式会社 鹿児島センター（南栄4丁目11-1・099-267-6723）です。</li>
+          <li>ピアノ、大型温水器、農機具、タイヤ、コンクリート片、ブロック、消火器、バッテリーなどは市の施設では処理できません。購入した販売店か専門業者に依頼します。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.kagoshima.lg.jp/shigenseisaku/gomi/kate/dashikata/dekinaimono/gomi.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鹿児島市「引っ越しごみや事業所ごみ等の処分」</a>、<a href="https://www.city.kagoshima.lg.jp/shigenseisaku/gomi/kate/dashikata/sesokojo/mochikomi.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鹿児島市「ごみ・資源物の持ち込み先」</a>、<a href="https://www.city.kagoshima.lg.jp/recycle/gomisyobuntesuuryou.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鹿児島市「令和9年4月1日から「ごみ処分手数料」を改定します」</a>、<a href="https://www.city.kagoshima.lg.jp/shigenseisaku/gomi/kate/dashikata/dekinaimono/tv/index.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鹿児島市「エアコン・テレビ・冷蔵庫・洗濯機の処分」</a>、<a href="https://www.city.kagoshima.lg.jp/shigenseisaku/gomi/kate/dashikata/sesokojo/shisetsu.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鹿児島市「特殊・危険なごみなど」</a>（いずれも2026年12月22日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
