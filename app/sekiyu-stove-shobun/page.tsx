@@ -132,6 +132,7 @@ const related = [
   { href: "/garage-katazuke/", label: "車庫・ガレージの片付け", desc: "工具・タイヤ・危険物の処分と進め方" },
   { href: "/muryou-kaishuu-chuui/", label: "「無料回収」をうたう業者の注意点", desc: "トラブルを避ける確認事項" },
   { href: "/oil-heater-shobun/", label: "オイルヒーターの処分方法", desc: "出せる自治体・出せない自治体とメーカーの引き取り" },
+  { href: "/halogen-heater-shobun/", label: "ハロゲンヒーターの処分方法", desc: "6市区の区分と品目名の探し方" },
 ];
 
 const faqLd = {

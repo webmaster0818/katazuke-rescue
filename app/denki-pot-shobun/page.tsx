@@ -117,6 +117,7 @@ const related: Related[] = [
   { href: "/water-server-shobun/", label: "ウォーターサーバーの処分方法", desc: "レンタル品の返却と購入品の出し方" },
   { href: "/furui-kaden-anzen-shobun/", label: "古い家電の安全確認と処分", desc: "長く使った家電の確認事項" },
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
+  { href: "/jousuiki-shobun/", label: "浄水器の処分方法", desc: "カートリッジと本体の区分" },
 ];
 
 export default function Page() {

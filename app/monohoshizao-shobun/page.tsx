@@ -134,6 +134,7 @@ const related: Related[] = [
   { href: "/kasa-shobun/", label: "傘の処分方法", desc: "9市区の区分と袋からはみ出すときの出し方" },
   { href: "/tsurizao-shobun/", label: "釣竿の処分方法", desc: "14市区の区分と針・糸・リールの出し方" },
   { href: "/iron-dai-shobun/", label: "アイロン台の処分方法", desc: "5市区の区分とアイロン本体の出し方" },
+  { href: "/kyatatsu-shobun/", label: "脚立の処分方法", desc: "2mの境目とはしご・踏み台との違い" },
 ];
 
 export default function Page() {

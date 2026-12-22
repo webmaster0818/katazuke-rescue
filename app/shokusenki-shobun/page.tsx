@@ -140,6 +140,7 @@ const related: Related[] = [
   { href: "/gas-konro-shobun/", label: "ガスコンロの処分方法", desc: "ビルトイン型とカセットコンロの違い" },
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスと認定事業者の回収" },
+  { href: "/namagomi-shoriki-shobun/", label: "生ごみ処理機の処分方法", desc: "4市の区分とコンポスト容器との違い" },
 ];
 
 export default function Page() {

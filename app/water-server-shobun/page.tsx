@@ -123,6 +123,7 @@ const related: Related[] = [
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
   { href: "/sodaigomi-size-kijun/", label: "粗大ごみになる大きさの基準", desc: "自治体ごとの違いと測り方" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可の確認方法", desc: "一般廃棄物の許可の見方" },
+  { href: "/jousuiki-shobun/", label: "浄水器の処分方法", desc: "カートリッジと本体の区分" },
 ];
 
 export default function Page() {

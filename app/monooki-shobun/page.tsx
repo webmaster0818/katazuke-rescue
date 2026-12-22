@@ -103,6 +103,7 @@ const related: Related[] = [
   { href: "/sodaigomi-moushikomi-nagare/", label: "粗大ごみ収集の申し込みの流れ", desc: "申し込みから収集日まで" },
   { href: "/niwa-fuyohin-shobun/", label: "庭の不用品の処分", desc: "庭まわりの物の片付け" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可の確認方法", desc: "依頼前に確かめること" },
+  { href: "/kyatatsu-shobun/", label: "脚立の処分方法", desc: "2mの境目とはしご・踏み台との違い" },
 ];
 
 export default function Page() {

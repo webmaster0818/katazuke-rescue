@@ -227,6 +227,7 @@ const related: Related[] = [
   { href: "/kitchen-shokki-seiri/", label: "食器・調理器具の整理", desc: "台所用品を減らす基準" },
   { href: "/bunbetsu-muzukashii-gomi/", label: "分別が難しいごみ", desc: "迷いやすい品目の考え方" },
   { href: "/gomidashi-rule-soudan/", label: "ごみ出しルールの相談先", desc: "集積所で困ったときの窓口" },
+  { href: "/namagomi-shoriki-shobun/", label: "生ごみ処理機の処分方法", desc: "4市の区分とコンポスト容器との違い" },
 ];
 
 export default function Page() {

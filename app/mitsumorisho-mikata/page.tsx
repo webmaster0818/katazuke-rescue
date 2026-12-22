@@ -123,6 +123,7 @@ const related = [
   { href: "/oosouji-gyousha-hani/", label: "大掃除を頼む範囲", desc: "自分で行う場所との分け方" },
   { href: "/fuyohin-shobun-route/", label: "不用品の処分ルート", desc: "手放し方の選択肢と使い分け" },
   { href: "/compare/curama-vs-meetsmore/", label: "くらしのマーケットとミツモアの違い", desc: "不用品回収の頼み方で比べる" },
+  { href: "/ihinseiri-gyousha-trouble/", label: "遺品整理業者とのトラブル", desc: "相談事例6件と契約前の確認項目" },
 ];
 
 const faqLd = {

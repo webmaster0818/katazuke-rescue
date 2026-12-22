@@ -147,6 +147,7 @@ const related: Related[] = [
   { href: "/sodaigomi-moushikomi-nagare/", label: "粗大ごみ収集の申し込みの流れ", desc: "一般的な手順と出すときの注意点" },
   { href: "/gyousha-kyoka-kakunin/", label: "片付け業者の許可の確認方法", desc: "一般廃棄物収集運搬業許可など" },
   { href: "/muryou-kaishuu-chuui/", label: "「無料回収」をうたう業者の注意点", desc: "トラブルを避ける確認事項" },
+  { href: "/halogen-heater-shobun/", label: "ハロゲンヒーターの処分方法", desc: "6市区の区分と品目名の探し方" },
 ];
 
 export default function Page() {

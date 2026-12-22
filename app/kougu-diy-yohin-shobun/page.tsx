@@ -123,6 +123,7 @@ const related = [
   { href: "/jiko-hannyu-shobun/", label: "ごみ処理施設への自己搬入", desc: "持ち込みが向く場面と事前確認" },
   { href: "/veranda-katazuke/", label: "ベランダの片付け", desc: "屋外に置かれた物の見直し方" },
   { href: "/lithium-battery-shobun/", label: "モバイルバッテリー・リチウムイオン電池の処分", desc: "発火を防ぐ出し方と回収先" },
+  { href: "/kyatatsu-shobun/", label: "脚立の処分方法", desc: "2mの境目とはしご・踏み台との違い" },
 ];
 
 const faqLd = {
