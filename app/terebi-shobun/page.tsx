@@ -119,6 +119,7 @@ const related: Related[] = [
   { href: "/muryou-kaishuu-chuui/", label: "「無料回収」をうたう業者の注意点", desc: "トラブルを避ける確認事項" },
   { href: "/tv-dai-shobun/", label: "テレビ台の処分方法", desc: "幅別の手数料とテレビ本体との分け方" },
   { href: "/dvd-player-shobun/", label: "DVDプレーヤーの処分方法", desc: "12市区の手数料とディスクの区分" },
+  { href: "/projector-shobun/", label: "プロジェクターの処分方法", desc: "7市区の手数料とスクリーンの扱い" },
 ];
 
 export default function Page() {

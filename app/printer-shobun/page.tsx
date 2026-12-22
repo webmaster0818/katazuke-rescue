@@ -131,6 +131,7 @@ const related: Related[] = [
   { href: "/office-shibutsu-seiri/", label: "退職・転勤時のオフィス私物整理", desc: "期限までに持ち帰る段取り" },
   { href: "/denwaki-shobun/", label: "電話機の処分方法", desc: "14市区の区分と子機の電池の扱い" },
   { href: "/shredder-shobun/", label: "シュレッダーの処分方法", desc: "8市区の手数料と細断した紙の分別" },
+  { href: "/scanner-shobun/", label: "スキャナーの処分方法", desc: "8市区の区分と卓上型の試算" },
 ];
 
 export default function Page() {

@@ -133,6 +133,7 @@ const related = [
   { href: "/soujiki-shobun/", label: "掃除機の処分方法", desc: "充電池の外し方と粗大ごみの手数料" },
   { href: "/earphone-sutekata/", label: "イヤホンの捨て方", desc: "有線とワイヤレスで違う出し方" },
   { href: "/dendou-jitensha-shobun/", label: "電動自転車の処分方法", desc: "11市区の手数料とバッテリーの扱い" },
+  { href: "/dendou-haburashi-shobun/", label: "電動歯ブラシの捨て方", desc: "電池を外せない製品の8市区の出し方" },
 ];
 
 const faqLd = {

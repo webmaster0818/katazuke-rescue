@@ -244,6 +244,7 @@ const related: Related[] = [
   { href: "/office-shibutsu-seiri/", label: "職場の私物の整理", desc: "会社の書類と私物の区別" },
   { href: "/heiten-katazuke/", label: "閉店・オフィス移転の片付け", desc: "事業所の什器・備品の処分" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクルの使い方", desc: "回収ボックスの対象と大きさ" },
+  { href: "/scanner-shobun/", label: "スキャナーの処分方法", desc: "8市区の区分と卓上型の試算" },
 ];
 
 export default function Page() {

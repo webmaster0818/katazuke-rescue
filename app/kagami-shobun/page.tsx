@@ -121,6 +121,7 @@ const related: Related[] = [
   { href: "/ofuro-senmenjo-katazuke/", label: "浴室・洗面所まわりの片付け", desc: "洗面台まわりの物の減らし方" },
   { href: "/locker-shobun/", label: "ロッカーの処分方法", desc: "9市区の区分と縦長・小型の試算" },
   { href: "/dresser-shobun/", label: "ドレッサー（鏡台）の処分方法", desc: "7市区の手数料と椅子の扱い" },
+  { href: "/partition-shobun/", label: "パーテーションの処分方法", desc: "6市区の区分と連結パネルの数え方" },
 ];
 
 export default function Page() {

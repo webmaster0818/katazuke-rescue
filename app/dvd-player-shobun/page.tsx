@@ -269,6 +269,7 @@ const related: Related[] = [
   { href: "/speaker-shobun/", label: "スピーカーの処分方法", desc: "12市区の区分と2台1組の数え方" },
   { href: "/compo-shobun/", label: "コンポの処分方法", desc: "ミニコンポ・ステレオセットの区分" },
   { href: "/rajikase-shobun/", label: "ラジカセの処分方法", desc: "5市区の区分と小型家電回収" },
+  { href: "/projector-shobun/", label: "プロジェクターの処分方法", desc: "7市区の手数料とスクリーンの扱い" },
 ];
 
 export default function Page() {

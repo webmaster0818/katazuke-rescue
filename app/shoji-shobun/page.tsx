@@ -136,6 +136,7 @@ const related: Related[] = [
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/sodaigomi-moushikomi-nagare/", label: "粗大ごみ収集の申し込みの流れ", desc: "一般的な手順と出すときの注意点" },
   { href: "/chintai-zanchibutsu/", label: "賃貸の残置物とは", desc: "借りる側・貸す側の考え方と相談先" },
+  { href: "/partition-shobun/", label: "パーテーションの処分方法", desc: "6市区の区分と連結パネルの数え方" },
 ];
 
 export default function Page() {

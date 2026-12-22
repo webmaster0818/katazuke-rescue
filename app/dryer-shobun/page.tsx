@@ -119,6 +119,7 @@ const related: Related[] = [
   { href: "/lithium-battery-shobun/", label: "モバイルバッテリー・リチウムイオン電池の処分", desc: "発火を防ぐ出し方と回収先" },
   { href: "/ofuro-senmenjo-katazuke/", label: "お風呂・洗面所の片付け", desc: "洗面台まわりの物の減らし方" },
   { href: "/furui-kaden-anzen-shobun/", label: "古い家電の安全確認と処分", desc: "長く使った家電の確認事項" },
+  { href: "/dendou-haburashi-shobun/", label: "電動歯ブラシの捨て方", desc: "電池を外せない製品の8市区の出し方" },
 ];
 
 export default function Page() {
