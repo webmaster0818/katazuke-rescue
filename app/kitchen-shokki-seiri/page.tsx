@@ -119,6 +119,7 @@ const related = [
   { href: "/kitchen-konro-seisou/", label: "キッチン・コンロの掃除", desc: "油汚れと換気扇の手入れ" },
   { href: "/katazuke-junban/", label: "片付けの順番", desc: "無理なく進める片付けの手順" },
   { href: "/bunbetsu-muzukashii-gomi/", label: "分別が難しいごみの出し方", desc: "区分に迷う物の考え方" },
+  { href: "/houchou-shobun/", label: "包丁の捨て方", desc: "6市区の区分と刃の包み方" },
   { href: "/recycle-shop-kaitori-heiyou/", label: "リサイクルショップ・買取の併用", desc: "売れる物を活かして手放す" },
   { href: "/fuyohin-shobun-route/", label: "不用品の処分ルートの使い分け", desc: "自治体・買取・業者の選び方" },
   { href: "/shuno-goods-tebanashi/", label: "収納用品の買いすぎへの対処", desc: "収納を増やす前に考えたいこと" },

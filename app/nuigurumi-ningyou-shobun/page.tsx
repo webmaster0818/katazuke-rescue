@@ -117,6 +117,7 @@ const faqs = [
 
 const related = [
   { href: "/butsudan-kamidana-seiri/", label: "仏壇・神棚の整理", desc: "宗教にかかわる物の扱いの考え方" },
+  { href: "/omamori-shobun/", label: "お守りの処分方法", desc: "神社へ返す方法と素材別の区分" },
   { href: "/kodomo-sakuhin-seiri/", label: "子どもの作品整理", desc: "本人の気持ちを尊重した進め方" },
   { href: "/ihinseiri-jibunde/", label: "遺品整理を自分で行う", desc: "自力で進めるときの手順と注意点" },
   { href: "/jikka-katazuke/", label: "実家の片付け", desc: "親と一緒に進めるための段取り" },

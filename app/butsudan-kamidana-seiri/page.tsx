@@ -117,6 +117,8 @@ const faqs = [
 
 const related = [
   { href: "/ihinseiri-jibunde/", label: "遺品整理を自分で進める方法", desc: "自分で行う範囲と業者に任せる範囲の線引き" },
+  { href: "/omamori-shobun/", label: "お守りの処分方法", desc: "神社へ返す方法と素材別の区分" },
+  { href: "/shogatsu-kazari-shobun/", label: "正月飾りの処分方法", desc: "しめ飾り・門松の分別とどんど焼き" },
   { href: "/jikka-katazuke/", label: "実家の片付けの進め方", desc: "親と合意しながら進める段取り" },
   { href: "/souzoku-ie-katazuke/", label: "相続した家の片付け", desc: "財産・書類が絡む片付けの注意点" },
   { href: "/service/ihinseiri/", label: "遺品整理業者の選び方", desc: "供養対応を含む業者選びの基準" },

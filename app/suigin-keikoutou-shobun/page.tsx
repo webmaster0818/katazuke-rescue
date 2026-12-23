@@ -157,6 +157,7 @@ const related = [
   { href: "/ihinseiri-jibunde/", label: "遺品整理の進め方", desc: "自分で行う手順と業者に任せる範囲" },
   { href: "/fuyohin-shobun-route/", label: "不用品の処分ルートの使い分け", desc: "自治体・買取・業者の選び方" },
   { href: "/ceiling-light-shobun/", label: "シーリングライトの処分方法", desc: "8市区の照明器具の手数料と蛍光管の外し方" },
+  { href: "/denkyu-shobun/", label: "電球の捨て方", desc: "白熱電球・LED電球の区分と見分け方" },
 ];
 
 const faqLd = {

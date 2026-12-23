@@ -123,6 +123,7 @@ const related = [
   { href: "/katazuke-rebound-boushi/", label: "片付けのリバウンド防止", desc: "きれいな状態を維持する仕組み" },
   { href: "/fuyohin-shobun-route/", label: "不用品の処分ルート", desc: "処分方法の選び方を詳しく" },
   { href: "/mado-amido-sash-seisou/", label: "窓・網戸・サッシの掃除手順", desc: "汚れの種類別の落とし方" },
+  { href: "/shogatsu-kazari-shobun/", label: "正月飾りの処分方法", desc: "しめ飾り・門松の分別とどんど焼き" },
 ];
 
 const faqLd = {

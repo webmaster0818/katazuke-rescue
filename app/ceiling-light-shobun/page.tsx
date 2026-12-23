@@ -101,6 +101,7 @@ const sources: Source[] = [
 
 const related: Related[] = [
   { href: "/suigin-keikoutou-shobun/", label: "蛍光灯・水銀体温計の処分", desc: "割らずに出す方法と割れたときの対処" },
+  { href: "/denkyu-shobun/", label: "電球の捨て方", desc: "白熱電球・LED電球の区分と見分け方" },
   { href: "/kogata-kaden-recycle/", label: "小型家電リサイクル", desc: "回収ボックスと対象品目" },
   { href: "/sodaigomi-tesuryou-hikaku/", label: "粗大ごみの手数料の自治体比較", desc: "ベッド・ソファ・たんすの例" },
   { href: "/sodaigomi-ken-konbini/", label: "粗大ごみ処理券はコンビニで買える？", desc: "8市区の取扱店と注意点" },
