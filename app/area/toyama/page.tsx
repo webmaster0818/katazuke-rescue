@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/toyama/";
-const UPDATED = "2026年11月18日";
-const UPDATED_ISO = "2026-11-18";
+const UPDATED = "2026年12月23日";
+const UPDATED_ISO = "2026-12-23";
 
 export const metadata: Metadata = {
   title: "富山のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -538,6 +538,20 @@ export default function AreaToyamaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         一方、二階からの搬出が必要な大型家具や、まとめて何点も手放す場面では、運び出しまで任せられる業者の方が適しています。家電リサイクル法の対象品目のように粗大ごみとして出せない物もあるため、対象外品目の処分先は先に調べておいてください。申し込み方法・料金・対象品目は自治体ごとに異なるため、必ず家のある市区町村の案内を確認してください。自治体と業者の役割分担は<Link href="/jichitai-gyousha-tsukaiwake/" className="text-primary underline underline-offset-2">自治体と業者の使い分けガイド</Link>、費用感の全体像は<Link href="/cost/price/" className="text-primary underline underline-offset-2">費用相場ページ</Link>で解説しています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-23 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">富山市の家電・パソコンの出し方と、資源物ステーションの年末年始の休み（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は、ごみ集積場には出せません。買い替える店か購入した店に引き取りを依頼する方法、郵便局でリサイクル料金を払って指定引取場所に持ち込む方法、富山市環境センター（予約専用 076-428-4040）に収集を申し込む方法の3つがあります。環境センターの収集運搬料金は、リサイクル料金とは別に1台1,570円です。</li>
+          <li>指定引取場所は、HARITA富山支店（森二丁目9-20・076-426-0330）と日本通運 富山指定引取場所（上野新町4-21・076-471-7025）です。どちらも日曜日と祝日は休みで、土曜日に休業する場合があります。</li>
+          <li>家庭で使っていた小型の電気製品とパソコンは、市内9か所の資源物ステーションに無料で持ち込めます。開設は土曜日・日曜日・祝日・休日の9時から15時までで、12月31日から1月3日までは全か所が休業します。1m以上の物、木製・布製の小型家電、石油ストーブなど灯油を使う物は持ち込めません。</li>
+          <li>ガスボンベ、タイヤ、バッテリー、農機具、消火器、オートバイ、ペンキなどは、ごみ集積場に出せません。市は、購入先か専門の業者に処理を依頼するよう案内しています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.toyama.lg.jp/kurashi/gomi/1010242/1005363.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">富山市「家電リサイクル」</a>、<a href="https://www.city.toyama.lg.jp/kurashi/gomi/1010242/1005376.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">富山市「小型廃家電リサイクル」</a>、<a href="https://www.city.toyama.lg.jp/kurashi/gomi/1010242/1005388.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">富山市「資源物ステーションの臨時休業」</a>、<a href="https://www.city.toyama.lg.jp/kurashi/gomi/1010228/1010230/1005535.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">富山市「燃やせないごみ」</a>（いずれも2026年12月23日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

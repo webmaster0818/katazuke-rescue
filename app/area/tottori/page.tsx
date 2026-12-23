@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/tottori/";
-const UPDATED = "2026年9月2日";
-const UPDATED_ISO = "2026-09-02";
+const UPDATED = "2026年12月23日";
+const UPDATED_ISO = "2026-12-23";
 
 export const metadata: Metadata = {
   title: "鳥取のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -543,6 +543,20 @@ export default function AreaTottoriPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         鳥取市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/tottori/sodaigomi/" className="text-primary underline underline-offset-2">鳥取市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-23 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">鳥取市の持ち込み先の年末年始の休みと、家電の出し方（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>引っ越しや片付け、遺品整理で一時的に多く出るごみは、まとめてごみステーションに出すことはできません。処理施設に直接搬入するか、一般廃棄物処理業の許可業者に依頼します。ごみステーションに出す場合は少量ずつに分け、可燃ごみとプラスチックごみは普段の量に加えて2袋までです。</li>
+          <li>可燃ごみの持ち込み先はリンピアいなば（河原町山手925）です。受け付けは月曜日から金曜日が8時30分から16時30分まで、土曜日が8時30分から12時までで、祝日も搬入できます。日曜日と1月1日から1月3日までは搬入できません。木製家具は幅120cm×高さ250cm×奥行90cmまで、畳は1日20枚までです。</li>
+          <li>不燃ごみの持ち込み先は鳥取県東部環境クリーンセンター（伏野2220・0857-59-1802）です。祝日と12月29日から1月3日までは搬入できません。180cm以上の物は持ち込めません。</li>
+          <li>テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機、エアコンは、購入した店か買い替える店に引き取りを依頼します。依頼できない場合は、郵便局でリサイクル料金を払い、指定引取場所（日ノ丸西濃運輸 鳥取支店＝湖山町東3丁目40、岡山県貨物運送 鳥取支店＝菖蒲665番地1）に持ち込みます。大型ごみ受付センターに運搬を頼む場合の収集運搬料金は、品目と大きさにより1,500円から3,000円で、リサイクル料金は別にかかります。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.tottori.lg.jp/page/4065.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鳥取市公式ウェブサイト「ごみステーションで収集できないごみ」</a>、<a href="https://www.city.tottori.lg.jp/page/4131.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鳥取市公式ウェブサイト「家庭ごみの直接搬入先」</a>、<a href="https://www.city.tottori.lg.jp/page/4120.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">鳥取市公式ウェブサイト「特定家電4品目（テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機、エアコン）の処理について」</a>（いずれも2026年12月23日に利用。編集部が要約・加工して作成）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>

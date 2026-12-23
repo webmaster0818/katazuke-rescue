@@ -4,8 +4,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/akita/";
-const UPDATED = "2026年8月21日";
-const UPDATED_ISO = "2026-08-21";
+const UPDATED = "2026年12月23日";
+const UPDATED_ISO = "2026-12-23";
 
 export const metadata: Metadata = {
   title: "秋田のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -539,6 +539,21 @@ export default function AreaAkitaPage() {
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
         秋田市の粗大ごみの手数料と申し込み方法は、市の公式情報をもとに<Link href="/area/akita/sodaigomi/" className="text-primary underline underline-offset-2">秋田市の粗大ごみの手数料と出し方</Link>にまとめています。
       </p>
+
+      {/* 地域固有の公式情報（2026-12-23 確認） */}
+      <div className="rounded-xl border border-border bg-surface-alt p-5 mb-6">
+        <h3 className="text-base font-bold text-text-primary mb-3">秋田市の年末年始の休みと、市で収集しない物（市の公式情報）</h3>
+        <ul className="list-disc pl-5 space-y-2 text-[15px] leading-8 text-text-secondary mb-3">
+          <li>年末年始の休みは、家庭ごみの収集が令和8年12月30日（水曜日）から令和9年1月3日（日曜日）まで、資源化物と粗大ごみの収集が12月29日（火曜日）から1月3日までです。粗大ごみのオンライン申し込みは年末年始も利用できますが、受け付けと申込完了メールの送付は1月4日（月曜日）以降になります。</li>
+          <li>総合環境センター（河辺豊成字虚空蔵大台滝1-1）への自己搬入は、12月30日から1月3日まで休みです。通常の受け入れは月曜日から土曜日（祝日を除く）の8時から16時30分までで、手数料は10kgごとに117円です。搬入できるのは、ごみの持ち主とその家族、市の許可業者に限られます。</li>
+          <li>テレビ、洗濯機・衣類乾燥機、エアコン、冷蔵庫・冷凍庫は市では収集しません。買い替える店か購入した店に引き取りを依頼します。購入した店が分からない場合は、秋田サスティナ協会（018-895-7900）に収集を申し込むか、郵便局でリサイクル料金を払い、指定引取場所（阪東商店＝向浜1-3-11、日本通運＝土崎港穀保町130番地38）に持ち込みます。</li>
+          <li>パソコンは市の収集の対象外です。縦15cm×横30cm×奥行き30cmの投入口に入る物は、市役所や市民サービスセンターなどの使用済み小型家電回収ボックスに出せます。入らない物は、メーカー等に回収を申し込みます。</li>
+          <li>タイヤ、バイク、農機具、プロパンガスボンベ、バッテリー、塗料類、農薬、耐火金庫、消火器などは市で収集・処理できません。市は販売店への返却を案内しています。</li>
+        </ul>
+        <p className="text-xs leading-6 text-text-secondary">
+          出典：<a href="https://www.city.akita.lg.jp/madoguchi/index.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">秋田市「窓口案内」掲載の「年末年始のご案内」</a>、<a href="https://www.city.akita.lg.jp/kurashi/recycle/1006078/1034538/1034539.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">秋田市「自己搬入のルール」</a>、<a href="https://www.city.akita.lg.jp/kurashi/recycle/1006070/1009920/1006225.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">秋田市「家電リサイクル法」</a>、<a href="https://www.city.akita.lg.jp/kurashi/recycle/1006070/1009920/1006239.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">秋田市「家庭用パソコンリサイクル」</a>、<a href="https://www.city.akita.lg.jp/kurashi/recycle/1006070/1006172.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">秋田市「使用済み小型家電の回収・リサイクルにご協力ください」</a>、<a href="https://www.city.akita.lg.jp/kurashi/recycle/1006070/1009920/1006212.html" className="text-primary underline underline-offset-2" target="_blank" rel="noopener noreferrer">秋田市「市が収集しないごみ」</a>（いずれも2026年12月23日確認）
+        </p>
+      </div>
 
       {/* 6｜選び方 */}
       <H2 id="erabikata" num="6">片付け業者を選ぶ際の4つの確認事項</H2>
