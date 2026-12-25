@@ -48,7 +48,7 @@ export default async function ReviewPage({ params }: Props) {
         headline: r.title,
         description: r.metaDescription,
         image: `https://katazuke-rescue.com${r.heroImage}`,
-        dateModified: "2026-06-16",
+        dateModified: r.dateModified ?? "2026-06-16",
         author: { "@type": "Organization", name: "片付けレスキュー" },
         publisher: { "@type": "Organization", name: "片付けレスキュー", url: "https://katazuke-rescue.com/" },
         mainEntityOfPage: `https://katazuke-rescue.com/review/${r.slug}/`,
@@ -74,7 +74,7 @@ export default async function ReviewPage({ params }: Props) {
         <span className="label inline-block mb-3 text-primary">業者レビュー</span>
         <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{r.title}</h1>
         <div className="flex items-center gap-3 text-sm text-text-muted mb-6">
-          <time dateTime="2026-06-16">最終更新：{r.updatedAt}</time>
+          <time dateTime={r.dateModified ?? "2026-06-16"}>最終更新：{r.updatedAt}</time>
           <span className="w-px h-3 bg-border" />
           <span>片付けレスキュー編集部</span>
         </div>
@@ -129,7 +129,7 @@ export default async function ReviewPage({ params }: Props) {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs text-text-muted">{r.infoSource}</p>
+        <p className="mt-3 text-xs text-text-muted break-words">{r.infoSource}</p>
       </section>
 
       {/* Reviews / testimonials */}

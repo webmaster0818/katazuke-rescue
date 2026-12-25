@@ -109,6 +109,11 @@ function H4({ children }: { children: ReactNode }) {
   );
 }
 
+// 業者カード（areaVendors.ts）の共通の記載を直した日。市区の公式ページの確認日（checked）とは別に、最終更新に反映する。
+const VENDORS_UPDATED = { iso: "2026-12-25", label: "2026年12月25日" };
+const lastUpdated = (d: { checked: string; checkedIso: string }) =>
+  d.checkedIso > VENDORS_UPDATED.iso ? { iso: d.checkedIso, label: d.checked } : VENDORS_UPDATED;
+
 export default function AreaCityPage({ d, otherAreas }: { d: AreaCityData; otherAreas: ReactNode }) {
   const path = `/area/${d.slug}/`;
   const n = d.vendors.length;
@@ -132,7 +137,7 @@ export default function AreaCityPage({ d, otherAreas }: { d: AreaCityData; other
     description: d.description,
     image: `${SITE}/images/hero-final.png`,
     datePublished: `${d.checkedIso}T00:00:00+09:00`,
-    dateModified: `${d.checkedIso}T00:00:00+09:00`,
+    dateModified: `${lastUpdated(d).iso}T00:00:00+09:00`,
     author: { "@type": "Organization", name: "片付けレスキュー編集部", url: SITE },
     publisher: { "@type": "Organization", name: "片付けレスキュー", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${path}` },
@@ -185,7 +190,7 @@ export default function AreaCityPage({ d, otherAreas }: { d: AreaCityData; other
         <span className="label inline-block mb-3 text-primary">エリア別 業者比較</span>
         <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{d.h1}</h1>
         <div className="flex items-center gap-3 text-sm text-text-muted mb-4">
-          <time dateTime={d.checkedIso}>最終更新：{d.checked}</time>
+          <time dateTime={lastUpdated(d).iso}>最終更新：{lastUpdated(d).label}</time>
           <span className="w-px h-3 bg-border" />
           <span>片付けレスキュー編集部</span>
         </div>
