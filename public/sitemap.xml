@@ -162,7 +162,7 @@
 <url><loc>https://katazuke-rescue.com/taikyo-katazuke/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/tokusou-seisou/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/gaichu-heya-seisou/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://katazuke-rescue.com/area/osaka/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://katazuke-rescue.com/area/osaka/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/nagoya/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/yokohama/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/fukuoka/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -176,7 +176,7 @@
 <url><loc>https://katazuke-rescue.com/futon-mattress-shobun/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/area/sapporo/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/sendai/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://katazuke-rescue.com/area/kyoto/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://katazuke-rescue.com/area/kyoto/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/kobe/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/oogata-kagu-shobun/</loc><lastmod>2026-10-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/irui-seiri/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -188,7 +188,7 @@
 <url><loc>https://katazuke-rescue.com/gomiyashiki-houchi-risk/</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/area/saitama/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/chiba/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://katazuke-rescue.com/area/hiroshima/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://katazuke-rescue.com/area/hiroshima/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/kitakyushu/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/hikkoshi-mae-danshari/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/sodaigomi-moushikomi-nagare/</loc><lastmod>2026-10-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -200,7 +200,7 @@
 <url><loc>https://katazuke-rescue.com/monooki-kaitai-mae-seiri/</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/monooki-shobun/</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://katazuke-rescue.com/area/shizuoka/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://katazuke-rescue.com/area/okayama/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://katazuke-rescue.com/area/okayama/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/kumamoto/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/niigata/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/pet-heya-seisou/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -345,13 +345,13 @@
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/toyama/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/nagasaki/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,19 +411,19 @@
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/aomori/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/akita/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/kochi/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -447,13 +447,13 @@
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/tokushima/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/matsue/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -555,10 +555,10 @@
   </url>
 <url><loc>https://katazuke-rescue.com/area/morioka/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/fukui/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://katazuke-rescue.com/area/tottori/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://katazuke-rescue.com/area/tottori/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/yamaguchi/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/oita/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://katazuke-rescue.com/area/miyazaki/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://katazuke-rescue.com/area/miyazaki/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/jiko-hannyu-shobun/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/mado-amido-sash-seisou/</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/genkan-getabako-seiri/</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -599,7 +599,7 @@
 <url><loc>https://katazuke-rescue.com/hikkoshi-go-nihodoki-katazuke/</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/higashiosaka/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://katazuke-rescue.com/area/amagasaki/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://katazuke-rescue.com/area/fujisawa/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://katazuke-rescue.com/area/fujisawa/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://katazuke-rescue.com/area/matsumoto/</loc>
     <lastmod>2026-12-25</lastmod>
@@ -608,7 +608,7 @@
   </url>
   <url>
     <loc>https://katazuke-rescue.com/area/fukuyama/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
