@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import LocalCompanyBlock from "@/components/LocalCompanyBlock";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/fukuoka/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2026年12月27日";
+const UPDATED_ISO = "2026-12-27";
 
 export const metadata: Metadata = {
   title: "福岡のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -499,6 +500,8 @@ export default function AreaFukuokaPage() {
           </div>
         </section>
       ))}
+
+      <LocalCompanyBlock slug="fukuoka" />
 
       {/* 2｜福岡の事情 */}
       <H2 id="fukuoka-jijo" num="2">福岡で片付け業者の利用を検討する場面</H2>

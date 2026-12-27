@@ -10,6 +10,7 @@ export interface LocalCompany {
   price: string;
   points: string[];
   sources: { label: string; url: string }[];
+  licensedOnly?: boolean; // 拠点は市外だが、その市の許可がある業者
   checked: string; // 例: 2026年12月27日
 }
 
@@ -391,6 +392,176 @@ export const localCompanies: Record<string, LocalCompany> = {
     ],
     sources: [
       { label: "店舗ページ", url: "https://www.katazukedou.com/store/hiroshima" },
+    ],
+    checked: "2026年12月27日",
+  },
+  takasaki: {
+    city: "高崎市",
+    name: "片付け堂高崎前橋店（株式会社ぐんま東庄）",
+    url: "https://www.katazukedou.com/store/takasakimaebashi",
+    address: "高崎市片岡町2丁目15-8",
+    permit: "高崎市の一般廃棄物収集運搬業（第41号）",
+    area: "高崎市・前橋市の全域",
+    price: "シングルお気軽プラン19,800円〜（軽トラック・1〜1.5㎥・作業員1名）、迅速プラン38,500円〜（税込）",
+    sources: [
+      { label: "店舗ページ", url: "https://www.katazukedou.com/store/takasakimaebashi" },
+    ],
+    checked: "2026年12月27日",
+    points: [
+      "倉賀野町・箕郷町・榛名・吉井町・新町など、高崎市の全域に対応しています。",
+      "粗大ごみの回収のほか、遺品整理やゴミ屋敷の清掃も受け付けています。",
+      "見積もりは無料です。店舗の営業は8時30分〜17時30分、休みはないと案内しています。",
+    ],
+  },
+  maebashi: {
+    city: "前橋市",
+    name: "片付け堂高崎前橋店（株式会社ぐんま東庄）",
+    url: "https://www.katazukedou.com/store/takasakimaebashi",
+    address: "高崎市片岡町2丁目15-8",
+    permit: "前橋市の一般廃棄物収集運搬業（第70号）",
+    area: "高崎市・前橋市の全域",
+    price: "シングルお気軽プラン19,800円〜（軽トラック・1〜1.5㎥・作業員1名）、迅速プラン38,500円〜（税込）",
+    sources: [
+      { label: "店舗ページ", url: "https://www.katazukedou.com/store/takasakimaebashi" },
+    ],
+    checked: "2026年12月27日",
+    licensedOnly: true,
+    points: [
+      "店舗は隣の高崎市にありますが、前橋市の許可も受けています。",
+      "大胡町・駒形町・総社町・荒牧町など、前橋市の全域に対応しています。",
+      "見積もりは無料です。店舗の営業は8時30分〜17時30分、休みはないと案内しています。",
+    ],
+  },
+  kitakyushu: {
+    city: "北九州市",
+    name: "アースプラザ",
+    url: "https://www.ep-clean.com/",
+    address: "北九州市小倉南区朽網東6-24",
+    permit: "一般廃棄物収集運搬業（北九一廃 第586号）",
+    area: "北九州市と周辺（市外は、その市町村の許可があるか確認してください）",
+    price: "カゴ車パック6,000円、軽トラパック12,000円、1t車パック35,000円、2t平車パック45,000円、2t箱車パック60,000円、3t箱車パック85,000円〜（税込か税別かの記載は見当たりません）",
+    points: [
+      "1K〜1DKの部屋は軽トラパック、2LDK〜3Kの部屋は2t箱車パックが目安です。2t箱車と3t箱車は、現地での無料見積もりが必要です。",
+      "遺品整理士が在籍しています。",
+      "営業時間は9時〜20時で、土日・祝日も対応しています。",
+    ],
+    sources: [
+      { label: "会社案内", url: "https://www.ep-clean.com/company" },
+      { label: "料金", url: "https://www.ep-clean.com/price" },
+    ],
+    checked: "2026年12月27日",
+  },
+  kurume: {
+    city: "久留米市",
+    name: "有限会社荒巻商店",
+    url: "https://aramakishouten.com/",
+    address: "久留米市善導寺町島1043-2",
+    permit: "久留米市の一般廃棄物収集運搬業（許可番号の記載は、確認したページにはありません）",
+    area: "久留米市（市外は業者に確認してください）",
+    price: "確認したページに金額の記載はありません。見積もりと相談は無料です",
+    points: [
+      "家の片付けと不用品の回収、遺品整理・生前整理の手伝いを受け付けています。",
+      "久留米市田主丸町に自社の中間処理場があります。",
+      "事業所の一般廃棄物・産業廃棄物や、機密文書の処理も扱っています。",
+    ],
+    sources: [
+      { label: "家庭の片付け・不用品回収の案内", url: "https://aramakishouten.com/news-cat/1746/" },
+    ],
+    checked: "2026年12月27日",
+  },
+  fukuoka: {
+    city: "福岡市",
+    licensedOnly: true,
+    name: "友心まごころサービス",
+    url: "https://yushin-magokoro.com/",
+    address: "本社：久留米市北野町中1156-1、大野城営業所：大野城市南ヶ丘5丁目1-19",
+    permit: "福岡市の一般廃棄物収集運搬業（第M01号）。遺品整理と引っ越しで出た家庭のごみに限る",
+    area: "福岡県全域。家庭のごみを運べるのは、許可がある市だけです（久留米市と福岡市の許可を掲載）",
+    price: "確認したページに金額の記載はありません。見積もりは無料で、見積もり後の追加料金はないと案内しています",
+    points: [
+      "福岡市の許可は、この会社が請け負った遺品整理と引っ越しのごみに限られます。家具1点だけを捨てたいときは、市の粗大ごみ収集を使ってください。",
+      "出張料と査定料は無料です。",
+      "受付は8時〜18時、年中無休です。",
+    ],
+    sources: [
+      { label: "許可・資格", url: "https://yushin-magokoro.com/approval/" },
+      { label: "公式サイト", url: "https://yushin-magokoro.com/" },
+    ],
+    checked: "2026年12月27日",
+  },
+  nara: {
+    city: "奈良市",
+    name: "株式会社川本商店",
+    url: "https://kansai-kaisyu.com/",
+    address: "奈良市古市814-1",
+    permit: "奈良市の一般廃棄物収集運搬業（許可番号の記載は、確認したページにはありません）",
+    area: "家庭のごみの許可がある市町村：奈良市・天理市・大和郡山市・山添村・安堵町",
+    price: "車両費と品物ごとの料金の合計。追加の作業員1名3,300円〜、家具の解体2,200円〜、仏壇の処分19,800円〜、お魂抜きを含む仏壇供養27,500円〜（税込）",
+    points: [
+      "不用品は1点から頼めます。部屋の片付けと一緒にハウスクリーニングや特殊清掃も頼めます。",
+      "仏壇の供養を受け付けていて、希望すれば供養の証明も発行します。",
+      "見積もりは無料です。営業は9時〜17時、土日・祝日は休みです。",
+    ],
+    sources: [
+      { label: "料金一覧・許可", url: "https://kansai-kaisyu.com/price/" },
+      { label: "公式サイト", url: "https://kansai-kaisyu.com/" },
+    ],
+    checked: "2026年12月27日",
+  },
+  kobe: {
+    city: "神戸市",
+    name: "神戸遺品処理.com（有限会社舞子運送）",
+    url: "https://www.kobe-ihinshori.com/",
+    address: "本社：神戸市垂水区西舞子4-6-10、営業所：神戸市西区伊川谷町潤和1015-1",
+    permit: "神戸市の一般廃棄物処理業（神戸市許可一廃第19号）",
+    area: "神戸市全域",
+    price: "事例の総額（税込）：引っ越し後に残った物の撤去105,000円、大型家具の処分175,000円。金額は量と条件で変わります",
+    points: [
+      "遺品や不用品の処分のほか、室内の清掃・引っ越し・リフォームも受け付けています。",
+      "立ち会えない場合は、作業のあとに写真で報告してもらえます。",
+      "受付は9時〜17時です。",
+    ],
+    sources: [
+      { label: "会社案内・許可", url: "https://www.kobe-ihinshori.com/company" },
+      { label: "公式サイト（事例）", url: "https://www.kobe-ihinshori.com/" },
+    ],
+    checked: "2026年12月27日",
+  },
+  naha: {
+    city: "那覇市",
+    name: "迅速廃棄隊-那覇-（合同会社マツバラ）",
+    url: "https://www.matubaraclean.co.jp/",
+    address: "那覇市字松川524-1",
+    permit: "那覇市の一般廃棄物収集運搬業（那覇市許可第19号）",
+    area: "家庭の不用品回収と遺品整理は那覇市内全域",
+    price: "確認したページに金額の記載はありません。見積もりで確認してください",
+    points: [
+      "家庭の不用品の回収と遺品整理のほか、那覇市内で生活ごみの回収もしています。",
+      "創業から約30年の会社です。",
+      "営業時間は9時〜19時、日曜は休みです。",
+    ],
+    sources: [
+      { label: "会社概要・許可", url: "https://www.matubaraclean.co.jp/company" },
+      { label: "公式サイト", url: "https://www.matubaraclean.co.jp/" },
+    ],
+    checked: "2026年12月27日",
+  },
+  tsu: {
+    city: "津市",
+    name: "株式会社向陽",
+    url: "https://www.kouyou-recycle.co.jp/",
+    address: "津市森町1922-1",
+    permit: "津市の一般廃棄物収集運搬業（津市指令環政第174号）",
+    area: "津市を中心に、許可がある範囲（市外は業者に確認してください）",
+    price: "部屋の状態・処分する量・人数・トラックの大きさで決まります。現地を調べてから見積もりを出します",
+    points: [
+      "遺品整理では、写真や手紙など残す物を確認しながら仕分けます。",
+      "ゴミ屋敷の片付けや、家電リサイクル法の対象になる家電の回収も受け付けています。",
+      "1981年に設立した会社です。営業時間は8時〜17時、日曜は休みです。",
+    ],
+    sources: [
+      { label: "遺品整理・部屋の片付け（許可）", url: "https://www.kouyou-recycle.co.jp/c-service-2" },
+      { label: "公式サイト", url: "https://www.kouyou-recycle.co.jp/" },
     ],
     checked: "2026年12月27日",
   },

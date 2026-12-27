@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import LocalCompanyBlock from "@/components/LocalCompanyBlock";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/maebashi/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2026年12月27日";
+const UPDATED_ISO = "2026-12-27";
 
 export const metadata: Metadata = {
   title: "前橋のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -500,6 +501,8 @@ export default function AreaMaebashiPage() {
           </div>
         </section>
       ))}
+
+      <LocalCompanyBlock slug="maebashi" />
 
       {/* 2｜前橋の事情 */}
       <H2 id="maebashi-jijo" num="2">前橋で片付け業者の利用を検討する場面</H2>

@@ -13,10 +13,10 @@ export default function LocalCompanyBlock({ slug }: { slug: string }) {
   return (
     <section id="jimoto" className="scroll-mt-20 mb-14">
       <h3 className="text-lg sm:text-xl font-bold text-text-primary border-b-2 border-primary pb-2 mb-5">
-        {c.city}に拠点がある許可業者｜{c.name}
+        {c.city}{c.licensedOnly ? "の許可を受けている業者" : "に拠点がある許可業者"}｜{c.name}
       </h3>
       <p className="text-[15px] leading-8 text-text-secondary mb-4">
-        上で紹介したサービスとは別に、{c.city}の業者へ直接頼む方法もあります。家庭の不用品を運ぶには、市町村の一般廃棄物収集運搬業の許可が必要です。公式サイトで許可を示している地元の業者を1社紹介します。
+        上で紹介したサービスとは別に、許可業者へ直接頼む方法もあります。家庭の不用品を運ぶには、市町村の一般廃棄物収集運搬業の許可が必要です。公式サイトで許可を示している{c.licensedOnly ? "" : "地元の"}業者を1社紹介します。
       </p>
       <div className="overflow-hidden rounded-2xl border border-border mb-4">
         <table className="w-full text-sm">
