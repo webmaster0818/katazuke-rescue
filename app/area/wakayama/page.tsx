@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import LocalCompanyBlock from "@/components/LocalCompanyBlock";
 
 const SITE = "https://katazuke-rescue.com";
 const PATH = "/area/wakayama/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2026年12月27日";
+const UPDATED_ISO = "2026-12-27";
 
 export const metadata: Metadata = {
   title: "和歌山のゴミ屋敷片付け・不用品回収業者おすすめ5選【2026年版】",
@@ -499,6 +500,8 @@ export default function AreaWakayamaPage() {
           </div>
         </section>
       ))}
+
+      <LocalCompanyBlock slug="wakayama" />
 
       {/* 2｜和歌山の事情 */}
       <H2 id="wakayama-jijo" num="2">和歌山で片付け業者の利用を検討する場面</H2>
